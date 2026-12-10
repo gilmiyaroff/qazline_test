@@ -401,10 +401,12 @@
           <div class="discount" id="result-discount">0 ₸</div>
           <div class="discount-note"></div>
         </div>
-        <p class="result-instruction">Укажите номер телефона, чтобы закрепить скидку за собой.</p>
+        <p class="result-instruction">Укажите имя и номер телефона, чтобы закрепить скидку за собой.</p>
       </div>
       <div class="result-actions">
         <form id="ql-lead-form" class="ql-lead-form">
+          <label for="ql-name">Ваше имя</label>
+          <input id="ql-name" name="Name" type="text" autocomplete="given-name" placeholder="Ваше имя" required maxlength="100">
           <label for="ql-phone">Номер телефона</label>
           <input id="ql-phone" name="Phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
           <button class="btn" id="ql-claim" type="submit">Забрать мою скидку</button>
@@ -697,7 +699,9 @@
     if(phone.length===10)phone='7'+phone;
     if(phone.length===11&&phone[0]==='8')phone='7'+phone.slice(1);
     if(!/^7\d{10}$/.test(phone)){$('ql-lead-status').textContent='Введите корректный номер телефона +7.';return;}
-    const payload={...attribution,phone:'+'+phone,coins:state.coins,discount:discountFor(state.coins),source:'qazline_quiz',quiz_version:'tilda-v1'};
+    const name=$('ql-name').value.trim();
+    if(!name){$('ql-lead-status').textContent='Укажите ваше имя.';return;}
+    const payload={...attribution,name,phone:'+'+phone};
     submitting=true;$('ql-claim').disabled=true;$('ql-lead-status').textContent='Отправляем заявку…';
     try{
       if(!demoMode&&typeof window.qazlineSubmitLead!=='function')throw Error('not_connected');
