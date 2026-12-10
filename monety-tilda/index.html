@@ -1,0 +1,750 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2C3360">
+  <meta name="description" content="20 ситуаций из жизни на казахском языке. Соберите монеты и получите скидку до 10 000 ₸ на обучение в Qazline.">
+  <link rel="canonical" href="https://gilmiyaroff.github.io/qazline_test/monety/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://gilmiyaroff.github.io/qazline_test/monety/">
+  <meta property="og:site_name" content="Qazline">
+  <meta property="og:title" content="Отвечай на вопросы — зарабатывай монеты — получай скидку | Qazline">
+  <meta property="og:description" content="20 жизненных ситуаций, золотые монеты и скидка на обучение до 10 000 ₸. Проверь свой казахский!">
+  <meta property="og:image" content="https://gilmiyaroff.github.io/qazline_test/monety/assets/qazline-social-preview.jpg">
+  <meta property="og:image:secure_url" content="https://gilmiyaroff.github.io/qazline_test/monety/assets/qazline-social-preview.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1672">
+  <meta property="og:image:height" content="941">
+  <meta property="og:image:alt" content="Интерактивная игра Qazline: отвечай на вопросы, собирай монеты и получи скидку">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Отвечай на вопросы — зарабатывай монеты — получай скидку | Qazline">
+  <meta name="twitter:description" content="20 вопросов, монеты и скидка на обучение.">
+  <meta name="twitter:image" content="https://gilmiyaroff.github.io/qazline_test/monety/assets/qazline-social-preview.jpg">
+  <title>Отвечай на вопросы — зарабатывай монеты — получай скидку | Qazline</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    #ql-game { --navy:#2C3360; --navy-dark:#1C2040; --orange:#EF630E; --orange-dark:#D95105; --cream:#FFF1E6; --light:#F4F6FA; --muted:#6D7390; --line:#E5E6EA; --white:#fff; --good:#177C55; --bad:#B54B3B; --font-body:Inter,sans-serif; --font-display:Oswald,sans-serif; box-sizing:border-box; min-height:100vh; color:var(--navy-dark); background:radial-gradient(ellipse at 95% -5%,#ffe4cf 0,transparent 36%),radial-gradient(ellipse at 0 90%,#e8ecff 0,transparent 33%),#F7F8FC; font:500 16px/1.5 var(--font-body); isolation:isolate; }
+    #ql-game *, #ql-game *::before, #ql-game *::after { box-sizing:border-box; }
+    #ql-game button, #ql-game a { -webkit-tap-highlight-color:transparent; }
+    #ql-game button { font:inherit; cursor:pointer; }
+    #ql-game button:disabled { cursor:default; }
+    #ql-game button:focus-visible, #ql-game a:focus-visible { outline:3px solid #ffb676; outline-offset:3px; }
+    #ql-game a { color:inherit; text-decoration:none; }
+    #ql-game h1, #ql-game h2, #ql-game h3, #ql-game p { margin:0; }
+    #ql-game .container { width:min(1100px,calc(100% - 40px)); margin-inline:auto; }
+    #ql-game .top { height:100px; display:flex; align-items:center; justify-content:space-between; gap:18px; }
+    #ql-game .brand { display:flex; align-items:center; gap:13px; min-width:0; }
+    #ql-game .brand img { width:177px; height:auto; display:block; mix-blend-mode:multiply; }
+    #ql-game .tag { color:var(--navy); border:1px solid #d5d9eb; background:#fff; border-radius:999px; padding:8px 13px; font-size:12px; font-weight:800; white-space:nowrap; letter-spacing:.035em; }
+    #ql-game .mobile-header-status { display:none; }
+    #ql-game .tiny-kicker { color:var(--orange); font-size:12px; letter-spacing:.13em; font-weight:900; text-transform:uppercase; }
+    #ql-game .display { font-family:var(--font-display); font-weight:600; letter-spacing:-.018em; line-height:1.08; text-transform:uppercase; }
+    #ql-game .btn { display:inline-flex; align-items:center; justify-content:center; gap:9px; min-height:56px; padding:15px 24px; border-radius:14px; border:0; background:var(--orange); color:#fff; font-weight:850; font-size:16px; text-align:center; box-shadow:0 9px 24px rgba(239,99,14,.22); transition:transform .15s,background .15s,box-shadow .15s; }
+    #ql-game .btn:hover:not(:disabled) { background:var(--orange-dark); transform:translateY(-2px); box-shadow:0 12px 27px rgba(239,99,14,.28); }
+    #ql-game .btn:active:not(:disabled) { transform:translateY(0); }
+    #ql-game .btn.secondary { color:var(--navy); background:#fff; border:1px solid #dfe2ef; box-shadow:none; }
+    #ql-game .btn.secondary:hover:not(:disabled) { background:#f8f9ff; box-shadow:none; }
+    #ql-game .btn:disabled { background:#d6d8e0; color:#fff; box-shadow:none; }
+    #ql-game .button-line { display:flex; align-items:center; gap:14px; flex-wrap:wrap; }
+    #ql-game .intro { padding:52px 0 82px; display:grid; grid-template-columns:1.1fr .9fr; gap:34px; align-items:center; }
+    #ql-game .hero h1 { font-size:clamp(47px,6.7vw,84px); color:var(--navy); margin:16px 0 22px; max-width:600px; }
+    #ql-game .hero h1 span { display:block; color:var(--orange); }
+    #ql-game .intro-lead { max-width:540px; color:#626985; font-size:18px; line-height:1.65; margin-bottom:25px; }
+    #ql-game .facts { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:30px; }
+    #ql-game .fact { display:inline-flex; align-items:center; gap:8px; padding:9px 12px; border:1px solid #e3e5ef; border-radius:10px; background:#fff; font-size:13px; color:#4d5578; font-weight:750; }
+    #ql-game .fact svg { width:19px; height:19px; }
+    #ql-game .smallprint { font-size:12px; font-weight:600; color:#858aa0; margin-top:14px; }
+    #ql-game .hero-art { min-height:455px; padding:28px; border:1px solid #e3e5ef; border-radius:32px; background:linear-gradient(160deg,#fff,#f1f3fd); position:relative; overflow:hidden; box-shadow:0 22px 55px rgba(44,51,96,.10); display:flex; flex-direction:column; justify-content:flex-start; }
+    #ql-game .hero-art:before { content:""; position:absolute; width:350px; height:350px; border-radius:50%; background:#ffeadb; top:-130px; right:-120px; }
+    #ql-game .hero-art:after { content:""; position:absolute; width:315px; height:315px; border:2px dashed rgba(239,99,14,.15); border-radius:50%; bottom:-175px; left:-110px; }
+    #ql-game .art-top { position:relative; z-index:1; align-self:flex-start; display:flex; flex-direction:column; align-items:flex-start; gap:12px; width:min(100%,340px); }
+    #ql-game .art-chip { display:block; width:fit-content; max-width:100%; padding:13px 17px; color:#fff; border-radius:17px; font:600 clamp(19px,2.4vw,26px)/1.14 var(--font-display); text-transform:uppercase; box-shadow:0 7px 18px #252b581c; }
+    #ql-game .art-chip-navy { background:var(--navy); }
+    #ql-game .art-chip-orange { background:var(--orange); transform:rotate(-2deg); }
+    #ql-game .art-chip-orange strong { display:block; font-size:1.25em; font-weight:700; margin-top:4px; white-space:nowrap; }
+    #ql-game .big-coin { position:relative; z-index:1; align-self:center; width:min(305px,80%); aspect-ratio:1; margin:auto 0; transform:rotate(-8deg); }
+    #ql-game .coin-art { display:block; width:100%; height:100%; object-fit:contain; filter:drop-shadow(0 12px 12px rgba(133,82,26,.28)); }
+    #ql-game .foot { text-align:center; color:#8c91a3; font-size:12px; padding:18px 0 30px; }
+    #ql-game .test-reset-wrap { display:flex; justify-content:center; padding:28px 16px 38px; }
+    #ql-game .test-reset-btn { border:1px dashed #b9bdce; background:rgba(255,255,255,.78); color:#666d87; border-radius:14px; padding:13px 22px; font:600 13px 'Inter',sans-serif; cursor:pointer; transition:background .2s,color .2s; }
+    #ql-game .test-reset-btn:hover { background:#fff; color:#303b6b; }
+    #ql-game .hidden { display:none!important; }
+    #ql-game .play { padding:18px 0 46px; }
+    #ql-game .game-top { display:flex; align-items:center; justify-content:space-between; gap:14px; margin-bottom:22px; }
+    #ql-game .game-heading { display:flex; align-items:center; gap:11px; min-width:0; }
+    #ql-game .back-btn { flex:none; padding:8px 12px; min-height:38px; border:1px solid #dfe2ec; border-radius:11px; background:#fff; color:var(--navy); font:800 12px/1.1 var(--font-body); cursor:pointer; }
+    #ql-game .back-btn:hover { border-color:var(--orange); color:var(--orange); }
+    #ql-game .game-title { color:var(--navy); font-weight:900; letter-spacing:-.02em; font-size:18px; }
+    #ql-game .mobile-question-counter { display:none; }
+    #ql-game .score-mobile { display:none; }
+    #ql-game .score-box { display:flex; align-items:center; gap:10px; background:#fff; border:1px solid #e4e5ee; border-radius:13px; padding:10px 15px; font-weight:900; white-space:nowrap; color:var(--navy); box-shadow:0 4px 12px #1c204009; }
+    #ql-game .mini-coin { display:block; width:30px; height:30px; flex:none; object-fit:contain; filter:drop-shadow(0 2px 3px #b97c2444); }
+    #ql-game .game-wrap { display:grid; grid-template-columns:245px minmax(0,1fr); align-items:start; gap:20px; }
+    #ql-game .journey { padding:27px 20px; background:#fff; border:1px solid #e5e6ef; border-radius:25px; box-shadow:0 8px 25px #2c33600b; }
+    #ql-game .journey h3 { font-size:12px; font-weight:900; letter-spacing:.09em; text-transform:uppercase; color:#9095aa; margin-bottom:22px; }
+    #ql-game .journey-step { display:flex; align-items:center; gap:12px; position:relative; padding:0 0 24px; color:#9da1b3; }
+    #ql-game .journey-step:last-child { padding-bottom:0; }
+    #ql-game .journey-step:not(:last-child):before { content:""; position:absolute; left:17px; top:36px; width:2px; height:calc(100% - 35px); background:#e9ebf1; }
+    #ql-game .journey-number { flex:none; width:36px; height:36px; border-radius:11px; display:grid; place-items:center; color:#8b90a7; background:#f1f2f6; font-weight:900; font-size:14px; }
+    #ql-game .journey-step.active .journey-number { color:#fff; background:var(--orange); }
+    #ql-game .journey-step.done .journey-number { background:#e2f5ea; color:var(--good); }
+    #ql-game .journey-step.active strong { color:var(--navy); }
+    #ql-game .journey-step strong { font-size:13px; display:block; line-height:1.3; }
+    #ql-game .journey-step small { font-size:11px; color:#969cb0; }
+    #ql-game .journey-note { border-top:1px solid #eef0f5; margin-top:27px; padding-top:19px; color:#8990a7; font-size:12px; line-height:1.65; }
+    #ql-game .question-panel { background:#fff; border:1px solid #e5e6ef; border-radius:25px; overflow:hidden; box-shadow:0 13px 40px #2c336012; }
+    #ql-game .question-head { padding:27px 30px 0; }
+    #ql-game .progress-meta { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:10px; color:var(--navy); font-size:13px; font-weight:850; }
+    #ql-game .progress-meta .overline { color:#9a9eb0; font-size:12px; }
+    #ql-game .progress-track { height:9px; border-radius:50px; background:#f0f1f5; overflow:hidden; }
+    #ql-game .progress-fill { display:block; width:0; height:100%; border-radius:50px; background:linear-gradient(90deg,var(--orange),#ffb46b); transition:width .45s ease; }
+    #ql-game .scene { margin:24px 30px 0; background:linear-gradient(130deg,#343D77,#1C2040); color:#fff; border-radius:20px; min-height:208px; position:relative; overflow:hidden; padding:25px 28px; }
+    #ql-game .scene:before { content:""; position:absolute; right:-73px; top:-86px; width:230px; height:230px; border:30px solid #ffffff0d; border-radius:50%; }
+    #ql-game .scene:after { content:""; position:absolute; right:23px; bottom:-79px; width:210px; height:210px; border:2px dashed #ffffff16; border-radius:50%; }
+    #ql-game .scene .scene-label { color:#ffcda8; font-weight:850; font-size:12px; letter-spacing:.09em; text-transform:uppercase; position:relative; z-index:1; }
+    #ql-game .scene-flex { display:flex; align-items:center; gap:18px; margin-top:15px; position:relative; z-index:1; }
+    #ql-game .scene-icon { display:grid; place-items:center; width:75px; height:75px; font-size:42px; border:1px solid #ffffff35; border-radius:18px; background:#ffffff1a; flex:none; }
+    #ql-game .scene-copy { min-width:0; }
+    #ql-game .scene-copy p { font-size:15px; line-height:1.55; color:#f2f0fa; }
+    #ql-game .speech { display:inline-block; background:#fff; color:var(--navy); font-size:clamp(17px,2.3vw,23px); line-height:1.32; font-weight:850; padding:11px 15px; border-radius:13px 13px 13px 2px; margin-top:11px; box-shadow:0 4px 18px #1015381a; }
+    #ql-game .scene .question-title { position:relative; z-index:1; font-size:clamp(21px,2.5vw,27px); font-weight:850; letter-spacing:-.025em; color:#fff; line-height:1.28; margin:15px 0 0; }
+    #ql-game .question-body { padding:16px 30px 30px; }
+    #ql-game .choices { display:grid; grid-template-columns:1fr 1fr; gap:11px; }
+    #ql-game .choice { display:flex; text-align:left; align-items:center; gap:12px; padding:14px 15px; min-height:77px; border:1.6px solid #e6e7ee; border-radius:14px; background:#fff; color:#333c65; font-size:15px; font-weight:750; line-height:1.35; transition:background .14s,border-color .14s,transform .14s; }
+    #ql-game .choice:hover:not(:disabled) { border-color:#f5a571; background:#fff8f2; transform:translateY(-1px); }
+    #ql-game .choice .letter { display:grid; place-items:center; flex:none; width:31px; height:31px; border-radius:9px; color:#727a98; background:#f2f3f7; font-size:12px; font-weight:900; }
+    #ql-game .choice.correct { background:#edfaf2; color:#12683f; border-color:#8bd3a9; }
+    #ql-game .choice.correct .letter { color:#fff; background:#228c58; }
+    #ql-game .choice.wrong { background:#fff0eb; color:#a54130; border-color:#e8a18c; }
+    #ql-game .choice.wrong .letter { color:#fff; background:#c65d48; }
+    #ql-game .choice:disabled { cursor:default; }
+    #ql-game .feedback { border-radius:13px; padding:16px; border:1px solid #d5ecdf; background:#effbf3; margin-top:15px; color:#20754b; line-height:1.55; font-size:14px; }
+    #ql-game .feedback strong { display:block; margin-bottom:4px; font-size:16px; }
+    #ql-game .feedback.try { border-color:#f9d5b4; background:#fff7ee; color:#935020; }
+    #ql-game .feedback.no { border-color:#eed2ca; background:#fff3ee; color:#945344; }
+    #ql-game .feedback-details { display:inline; border:0; background:transparent; color:inherit; text-decoration:underline; font-size:12px; font-weight:800; padding:3px 0 3px 8px; }
+    #ql-game .answer-translations { display:none; gap:7px; margin-top:12px; padding-top:11px; border-top:1px solid currentColor; }
+    #ql-game .feedback.expanded .answer-translations { display:grid; }
+    #ql-game .translation-heading { font-size:13px; font-weight:900; }
+    #ql-game .translation-row { display:grid; grid-template-columns:25px minmax(0,1fr); gap:8px; align-items:start; color:var(--navy-dark); border-radius:9px; background:#ffffffbb; padding:7px 8px; line-height:1.35; }
+    #ql-game .translation-letter { display:grid; place-items:center; width:24px; height:24px; border-radius:7px; background:#e9ebf3; color:var(--navy); font-size:11px; font-weight:900; }
+    #ql-game .translation-row.correct { background:#d9f3e5; }
+    #ql-game .translation-row.correct .translation-letter { background:#228c58; color:#fff; }
+    #ql-game .translation-original { font-weight:800; font-size:12px; }
+    #ql-game .translation-meaning { margin-top:2px; font-size:12px; font-weight:500; }
+    #ql-game .question-actions { display:flex; align-items:center; gap:12px; padding-top:16px; }
+    #ql-game .question-actions .back-btn { min-height:48px; min-width:112px; padding:10px 17px; font-size:14px; }
+    #ql-game .question-actions .earned { margin-right:auto; }
+    #ql-game .question-actions .earned { font-size:13px; font-weight:750; color:#8d91a7; }
+    #ql-game .question-actions .earned b { color:var(--orange); }
+    #ql-game .coin-burst { pointer-events:none; position:fixed; z-index:99; color:var(--orange); font-weight:900; font:700 26px var(--font-display); animation:coin-pop .95s ease-out forwards; text-shadow:0 2px 12px #ffcfaa; }
+    #ql-game .gold-coin { display:inline-grid; place-items:center; width:1.2em; height:1.2em; flex:none; border-radius:50%; border:.09em solid #ffe99d; background:radial-gradient(circle at 30% 22%,#fff6c7 0%,#ffe16e 29%,#f6b92d 66%,#c67d10 100%); color:#a76b0c; box-shadow:inset -.08em -.08em .12em #a96c1155,inset .07em .07em .12em #fff9d9,0 .07em .16em #a8762433; font:800 .9em/1 var(--font-display); vertical-align:-.15em; }
+    #ql-game .gold-coin::after { content:"₸"; text-shadow:0 1px #fff1b4; }
+    #ql-game .coin-burst .gold-coin { font-size:21px; vertical-align:-.12em; }
+    @keyframes coin-pop { 0%{opacity:0;transform:translateY(15px) scale(.65)} 20%{opacity:1;transform:translateY(0) scale(1.25)} 100%{opacity:0;transform:translateY(-75px) scale(1)} }
+    /* Редкие декоративные монетки на стартовом экране. Не перехватывают касания. */
+    #ql-game .flying-coins { position:fixed; inset:0; z-index:5; overflow:hidden; pointer-events:none; }
+    #ql-game:not(.intro-active) .flying-coins { display:none; }
+    #ql-game .flying-coin { position:absolute; top:-62px; width:var(--size,30px); aspect-ratio:1; border-radius:50%; border:3px solid #ffe6a0; background:radial-gradient(circle at 32% 25%,#fff4bc 0%,#ffd569 31%,#f9a932 69%,#dc7814 100%); box-shadow:inset -3px -3px 5px #b96b1855,inset 2px 2px 4px #fff7ca,0 3px 12px #af680e42; display:grid; place-items:center; color:#c1751b; font:800 calc(var(--size,30px) * .54)/1 var(--font-display); backface-visibility:visible; animation:coin-fall var(--duration,6s) linear forwards; will-change:transform; }
+    #ql-game .flying-coin::before { content:""; position:absolute; inset:3px; border:1px solid #fff0bd; border-radius:50%; }
+    #ql-game .flying-coin::after { content:"₸"; text-shadow:0 1px #fff4ba; }
+    @keyframes coin-fall { 0%{opacity:0;transform:translate3d(0,-30px,0) rotateY(0deg) rotateZ(-12deg) scale(.8)} 8%{opacity:.85} 85%{opacity:.85} 100%{opacity:0;transform:translate3d(var(--drift,25px),calc(100svh + 110px),0) rotateY(1080deg) rotateZ(40deg) scale(.9)} }
+    #ql-game .result { width:min(760px,calc(100% - 40px)); margin:22px auto 0; padding-bottom:40px; }
+    #ql-game .result-top { text-align:center; margin:0 0 20px; }
+    #ql-game .result-top .display { font-size:clamp(37px,5.7vw,54px); color:var(--navy); margin:10px 0; }
+    #ql-game .certificate { background:linear-gradient(145deg,#fff,#fffdfa 60%,#fff1e6); border:2px solid #ffdbbd; border-radius:27px; padding:30px clamp(20px,5vw,42px); box-shadow:0 18px 60px #2c336017; overflow:hidden; position:relative; text-align:center; }
+    #ql-game .certificate:before { content:""; position:absolute; width:265px; height:265px; right:-155px; top:-140px; border:45px solid #fff1e6; border-radius:50%; }
+    #ql-game .congrats { color:var(--navy); font:600 clamp(30px,5.5vw,43px)/1.1 var(--font-display); text-transform:uppercase; position:relative; }
+    #ql-game .reward-block { margin:24px auto 18px; padding:22px 12px 18px; max-width:445px; color:#fff; border-radius:21px; background:linear-gradient(125deg,#343d75,#1c2040); position:relative; }
+    #ql-game .reward-caption { color:#e2e3f7; font-weight:800; font-size:12px; letter-spacing:.1em; text-transform:uppercase; }
+    #ql-game .coins-number { font:700 clamp(41px,7vw,62px)/1.13 var(--font-display); margin:4px 0 1px; }
+    #ql-game .coins-number .coin-inline { display:inline-block; width:.82em; height:.82em; object-fit:contain; vertical-align:-.07em; filter:drop-shadow(0 3px 5px #0c123655); }
+    #ql-game .reward-divider { height:1px; background:#ffffff29; margin:13px auto 14px; width:75%; }
+    #ql-game .discount { color:#ffac68; font:700 clamp(48px,8vw,75px)/1.12 var(--font-display); letter-spacing:-.015em; }
+    #ql-game .discount-note { color:#e0e2f0; font-size:13px; font-weight:700; margin-top:2px; }
+    #ql-game .result-instruction { color:#333c64; font-weight:850; line-height:1.45; font-size:16px; max-width:500px; margin:0 auto; }
+    #ql-game .result-instruction span { color:var(--orange); }
+    #ql-game .result-actions { text-align:center; display:flex; align-items:center; justify-content:center; flex-direction:column; gap:12px; margin:22px auto 0; }
+    #ql-game .wa-button { width:100%; max-width:515px; min-height:62px; background:#188653; box-shadow:0 10px 25px #1886532c; }
+    #ql-game .wa-button:hover { background:#116d43; box-shadow:0 12px 27px #18865344; }
+    #ql-game .review-button { background:#fff; color:var(--navy); border:1.5px solid #dfe2ed; box-shadow:none; min-height:46px; font-size:14px; width:100%; max-width:515px; }
+    #ql-game .review-button:hover { background:#f5f6fc; border-color:#cbd0e3; box-shadow:none; }
+    #ql-game .wa-icon { width:23px; height:23px; fill:currentColor; }
+    #ql-game .result-disclaimer { font-size:12px; text-align:center; color:#a0a4b3; max-width:490px; margin:12px auto 0; }
+    @media(max-width:890px) { #ql-game .intro{gap:20px} #ql-game .hero-art{min-height:400px} #ql-game .art-card:nth-child(2){display:none} #ql-game .art-bottom{grid-template-columns:1fr} #ql-game .game-wrap{grid-template-columns:1fr} #ql-game .journey{display:none} #ql-game .play{max-width:760px;margin:0 auto} }
+    @media(max-width:640px) { #ql-game .container{width:calc(100% - 28px)} #ql-game .top{height:78px} #ql-game .brand img{width:144px} #ql-game .tag{font-size:10px;padding:7px 10px} #ql-game .intro{display:flex;flex-direction:column;align-items:stretch;padding:34px 0 50px;gap:28px} #ql-game .hero h1{font-size:clamp(44px,10.2vw,62px);margin:13px 0 15px} #ql-game .intro-lead{font-size:16px;margin-bottom:19px} #ql-game .facts{margin-bottom:22px} #ql-game .fact{font-size:12px;padding:8px 10px} #ql-game .button-line .btn{width:100%} #ql-game .hero-art{min-height:290px;padding:18px;border-radius:24px} #ql-game .big-coin{width:165px;border-width:8px;position:absolute;left:calc(50% - 82px);top:63px} #ql-game .big-coin:before{inset:10px} #ql-game .coin-content b{font-size:33px} #ql-game .coin-content small{font-size:10px} #ql-game .art-bottom{align-self:flex-end;width:51%} #ql-game .art-card{padding:9px;border-radius:11px} #ql-game .art-card .emoji{font-size:21px} #ql-game .art-card strong{font-size:11px} #ql-game .art-card small{font-size:10px} #ql-game .play{padding-top:8px} #ql-game .game-top{margin-bottom:14px} #ql-game .game-title{font-size:14px} #ql-game .score-box{font-size:13px;padding:8px 11px} #ql-game .question-panel{border-radius:21px} #ql-game .question-head{padding:20px 18px 0} #ql-game .scene{margin:19px 15px 0;padding:20px 18px;min-height:190px;border-radius:16px} #ql-game .scene-flex{gap:12px;margin-top:13px} #ql-game .scene-icon{width:50px;height:50px;font-size:28px;border-radius:12px} #ql-game .scene-copy p{font-size:13px} #ql-game .speech{font-size:17px;padding:9px 11px} #ql-game .question-body{padding:19px 15px 20px} #ql-game .question-title{font-size:22px;margin-bottom:15px} #ql-game .choices{grid-template-columns:1fr;gap:9px} #ql-game .choice{min-height:56px;padding:11px 12px;font-size:14px} #ql-game .choice .letter{width:28px;height:28px} #ql-game .question-actions .btn{padding-inline:18px;min-height:50px} #ql-game .attempt-note{font-size:11px} #ql-game .result{width:calc(100% - 26px);margin-top:6px} #ql-game .result-top .display{font-size:34px} #ql-game .result-top p{font-size:13px} #ql-game .certificate{padding:23px 16px;border-radius:20px} #ql-game .certificate-logo{width:145px;margin-bottom:14px} #ql-game .congrats{font-size:31px} #ql-game .reward-block{margin:19px auto 15px;padding:19px 10px 16px} #ql-game .coins-number{font-size:46px} #ql-game .discount{font-size:56px} #ql-game .result-instruction{font-size:14px} #ql-game .screenshot-note{font-size:11px} }
+    /* Компактный игровой экран: весь вопрос и кнопка ответа помещаются на телефоне. */
+    @media(max-width:640px) {
+      #ql-game.playing .top { height:52px; gap:8px; }
+      #ql-game.playing .brand img { width:94px; }
+      #ql-game.playing .mobile-header-status { display:flex; align-items:center; justify-content:flex-end; gap:7px; min-width:0; margin-left:auto; }
+      #ql-game.playing .header-question { color:var(--navy); font-size:11px; font-weight:900; white-space:nowrap; }
+      #ql-game.playing .header-score { display:flex; align-items:center; gap:4px; border:1px solid #e4e5ee; border-radius:10px; padding:5px 6px; background:#fff; color:var(--navy); font-size:11px; font-weight:900; white-space:nowrap; }
+      #ql-game.playing .header-score img { width:22px; height:22px; object-fit:contain; }
+      #ql-game.playing .game-top { display:none; }
+      #ql-game.playing .tag, #ql-game.playing .foot { display:none; }
+      #ql-game .play { padding:0 0 10px; }
+      #ql-game .game-top { gap:6px; margin-bottom:6px; min-height:35px; }
+      #ql-game .game-heading { gap:6px; }
+      #ql-game .mobile-question-counter { font-size:12px; }
+      #ql-game .game-title .desktop-label { display:none; }
+      #ql-game .mobile-question-counter { display:inline; font-size:14px; }
+      #ql-game .score-desktop { display:none; }
+      #ql-game .score-mobile { display:inline; }
+      #ql-game .score-box { padding:5px 9px; font-size:12px; gap:7px; border-radius:10px; }
+      #ql-game .mini-coin { width:25px; height:25px; }
+      #ql-game .question-panel { border-radius:16px; }
+      #ql-game .question-head { padding:10px 10px 0; }
+      #ql-game .progress-meta { display:none; }
+      #ql-game .progress-track { height:5px; }
+      #ql-game .scene { margin:8px 9px 0; padding:10px 12px; min-height:0; border-radius:13px; }
+      #ql-game .scene-label { font-size:10px; }
+      #ql-game .scene-flex { margin-top:6px; gap:9px; align-items:center; }
+      #ql-game .scene-icon { width:38px; height:38px; font-size:23px; border-radius:9px; }
+      #ql-game .scene-copy p { font-size:12px; line-height:1.3; }
+      #ql-game .speech { margin-top:5px; padding:6px 9px; font-size:14px; line-height:1.25; border-radius:9px 9px 9px 2px; }
+      #ql-game .question-body { padding:12px 10px 10px; }
+      #ql-game .scene .question-title { font-size:clamp(17px,4.6vw,20px); line-height:1.23; margin-top:8px; }
+      #ql-game .choices { gap:7px; }
+      #ql-game .choice { min-height:50px; padding:9px 10px; font-size:14px; border-radius:11px; gap:10px; }
+      #ql-game .choice .letter { width:27px; height:27px; }
+      #ql-game .feedback { margin-top:7px; padding:7px 10px; font-size:12px; }
+      #ql-game .feedback strong { display:inline; margin:0; font-size:13px; }
+      #ql-game .feedback > span { display:none; }
+      #ql-game .feedback.expanded > span { display:block; margin-top:5px; }
+      #ql-game .feedback-details { display:inline; }
+      #ql-game .feedback.try { display:none; }
+      #ql-game .question-actions { position:sticky; bottom:env(safe-area-inset-bottom, 0px); z-index:2; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:8px; padding-top:7px; background:#fff; }
+      #ql-game .question-actions .earned { grid-column:1/-1; font-size:12px; }
+      #ql-game .question-actions .back-btn, #ql-game .question-actions .btn { width:100%; min-width:0; min-height:43px; padding:9px 10px; font-size:14px; margin:0; }
+      #ql-game .question-actions .btn.hidden { display:inline-flex!important; pointer-events:none; }
+    }
+    @media(max-width:640px) and (max-height:720px) {
+      #ql-game.playing .top { height:45px; }
+      #ql-game.playing .brand img { width:86px; }
+      #ql-game .game-top { min-height:31px; margin-bottom:3px; }
+      #ql-game .question-head { padding-top:7px; }
+      #ql-game .scene { margin-top:6px; padding:8px 10px; }
+      #ql-game .scene-label { display:none; }
+      #ql-game .scene-flex { margin-top:0; }
+      #ql-game .scene-icon { width:34px; height:34px; font-size:20px; }
+      #ql-game .question-body { padding:9px 10px; }
+      #ql-game .scene .question-title { font-size:17px; margin-top:6px; }
+      #ql-game .choices { gap:5px; }
+      #ql-game .choice { min-height:44px; padding:7px 9px; }
+      #ql-game .question-actions .btn { min-height:40px; }
+    }
+    /* Первый экран телефона: композиция под портретный экран, без длинной прокрутки. */
+    @media(max-width:640px) {
+      #ql-game.intro-active { min-height:100svh; }
+      #ql-game.intro-active .top { height:54px; }
+      #ql-game.intro-active .brand img { width:119px; }
+      #ql-game.intro-active .tag { font-size:10px; padding:6px 9px; }
+      #ql-game.intro-active .foot { display:none; }
+      #ql-game .intro { display:grid; grid-template-columns:minmax(0,1fr); grid-template-areas:"kicker" "title" "prize" "facts" "action"; gap:clamp(6px,1.2svh,12px); align-content:space-evenly; min-height:calc(100svh - 54px); padding:8px 0 max(12px,env(safe-area-inset-bottom,12px)); }
+      #ql-game .intro .hero { display:contents; }
+      #ql-game .intro .tiny-kicker { grid-area:kicker; font-size:11px; letter-spacing:.1em; }
+      #ql-game .intro .hero h1 { grid-area:title; font-size:clamp(31px,9.3vw,43px); line-height:1.02; max-width:none; margin:0; text-wrap:balance; }
+      #ql-game .intro .hero h1 span { display:block; }
+      #ql-game .intro .hero-art { grid-area:prize; width:100%; height:auto; min-height:0; max-height:210px; aspect-ratio:16/9; padding:16px; border-radius:22px; display:block; }
+      #ql-game .intro .hero-art:before { width:240px; height:240px; top:-130px; right:-70px; }
+      #ql-game .intro .hero-art:after { width:190px; height:190px; bottom:-125px; left:-60px; }
+      #ql-game .intro .art-top { align-items:stretch; justify-content:center; gap:8px; width:48%; max-width:48%; height:100%; }
+      #ql-game .intro .art-chip { width:100%; padding:10px 11px; border-radius:13px; font-size:clamp(15px,3.7vw,19px); line-height:1.12; }
+      #ql-game .intro .art-chip-orange strong { font-size:1.35em; margin-top:5px; }
+      #ql-game .intro .big-coin { position:absolute; width:clamp(116px,41vw,180px); top:50%; right:3px; left:auto; margin:0; transform:translateY(-50%) rotate(-8deg); }
+      #ql-game .intro .art-bottom { display:none; }
+      #ql-game .intro .intro-lead { grid-area:lead; font-size:14px; line-height:1.38; color:#555e7d; max-width:none; margin:0; }
+      #ql-game .intro .facts { grid-area:facts; gap:5px; margin:0; }
+      #ql-game .intro .fact { font-size:11px; padding:5px 7px; border-radius:8px; }
+      #ql-game .intro .button-line { grid-area:action; display:block; }
+      #ql-game .intro .button-line .btn { min-height:52px; padding:11px 18px; border-radius:13px; }
+      #ql-game .intro .smallprint { grid-area:note; font-size:11px; line-height:1.3; margin:0; color:#757d98; }
+    }
+    @media(max-width:640px) and (max-height:700px) {
+      #ql-game.intro-active .top { height:47px; }
+      #ql-game.intro-active .brand img { width:104px; }
+      #ql-game .intro { min-height:calc(100svh - 47px); gap:5px; padding:5px 0 9px; }
+      #ql-game .intro .hero h1 { font-size:clamp(29px,9vw,38px); }
+      #ql-game .intro .hero-art { max-height:170px; }
+      #ql-game .intro .intro-lead { font-size:13px; line-height:1.32; }
+      #ql-game .intro .fact { padding:4px 6px; font-size:10.5px; }
+      #ql-game .intro .button-line .btn { min-height:46px; }
+      #ql-game .intro .smallprint { font-size:10.5px; }
+    }
+    /* Иллюстрации к 20 ситуациям: полноценный кадр на десктопе, компактный на телефоне. */
+    #ql-game .scene-icon { width:172px; height:172px; overflow:hidden; position:relative; padding:0; border-radius:16px; border:2px solid #ffffff42; background:#ffffff1a; box-shadow:0 8px 22px #10153833; }
+    #ql-game .scene-image { width:100%; height:100%; display:block; object-fit:cover; }
+    #ql-game .scene-emoji { display:none; }
+    #ql-game .scene-icon.fallback .scene-image { display:none; }
+    #ql-game .scene-icon.fallback .scene-emoji { position:absolute; inset:0; display:grid; place-items:center; font-size:44px; }
+    @media(max-width:640px) {
+      #ql-game .scene-flex { align-items:flex-start; }
+      #ql-game .scene-icon { width:clamp(79px,23vw,100px); height:clamp(79px,23vw,100px); border-radius:10px; }
+    }
+    @media(max-width:640px) and (max-height:720px) {
+      #ql-game .scene-icon { width:74px; height:74px; }
+    }
+    /* Иллюстрация сверху, единый блок с вопросом под ней. */
+    #ql-game .scene { background:none; padding:0; overflow:visible; min-height:0; }
+    #ql-game .scene:before, #ql-game .scene:after { display:none; }
+    #ql-game .scene-flex { display:grid; grid-template-columns:minmax(0,1fr); align-items:end; gap:0; margin-top:0; overflow:hidden; border-radius:18px; }
+    #ql-game .scene-icon { grid-area:1 / 1; width:100%; height:clamp(340px,40vw,470px); border:0; border-radius:0; background:#eeeef4; box-shadow:none; }
+    #ql-game .scene-copy { grid-area:1 / 1; position:relative; z-index:1; width:100%; box-sizing:border-box; padding:20px 24px 24px; border-radius:0; background:linear-gradient(180deg,rgba(32,39,78,.76),rgba(25,30,65,.92)); color:#fff; }
+    #ql-game .scene .question-title { margin-top:12px; }
+    @media(max-width:640px) {
+      #ql-game .scene { margin:9px 10px 0; padding:0; }
+      #ql-game .scene-flex { border-radius:13px; }
+      #ql-game .scene-icon { width:100%; height:clamp(310px,43svh,420px); border-radius:0; }
+      #ql-game .scene-copy { padding:13px 15px 15px; border-radius:0; }
+      #ql-game .scene-label { display:block; font-size:10px; }
+      #ql-game .scene-copy p { margin-top:5px; }
+      #ql-game .scene .question-title { margin-top:8px; font-size:clamp(17px,4.5vw,20px); }
+      #ql-game .question-body { padding-top:10px; }
+    }
+    @media(max-width:640px) and (max-height:720px) {
+      #ql-game .scene-icon { height:clamp(265px,41svh,310px); }
+      #ql-game .scene-copy { padding:9px 12px 10px; }
+      #ql-game .scene .question-title { margin-top:5px; font-size:17px; }
+    }
+    /* Короткие названия мест не нужны: сама ситуация сообщает контекст. */
+    #ql-game .scene-label { display:none!important; }
+    #ql-game .scene-copy p { font-size:clamp(16px,1.7vw,19px); line-height:1.42; font-weight:600; }
+    /* Обратная связь поверх иллюстрации не меняет высоту карточки и положение кнопки. */
+    #ql-game .scene #feedback { position:absolute; z-index:4; top:12px; left:12px; right:12px; pointer-events:none; }
+    #ql-game .scene #feedback .feedback { max-width:520px; margin:0; box-shadow:0 8px 24px #11163838; pointer-events:auto; }
+    #ql-game .scene #feedback.expanded { position:relative; top:auto; left:auto; right:auto; margin-top:9px; }
+    #ql-game .scene #feedback.expanded .feedback { max-width:none; box-shadow:none; }
+    @media(max-width:640px) {
+      #ql-game .scene-copy p { font-size:15px; line-height:1.38; }
+      #ql-game .scene #feedback { top:8px; left:8px; right:8px; }
+    }
+    @media(prefers-reduced-motion:reduce) { #ql-game *, #ql-game *::before, #ql-game *::after{transition:none!important;animation:none!important;scroll-behavior:auto!important;} #ql-game .flying-coins{display:none!important;} }
+  #ql-game .ql-lead-form{width:min(100%,420px);display:grid;gap:12px;text-align:left}
+#ql-game .ql-lead-form label{font-weight:800;color:var(--navy)}
+#ql-game .ql-lead-form input{box-sizing:border-box;width:100%;border:2px solid #e1e4ed;border-radius:14px;padding:15px;font:inherit;background:white;color:#172044}
+#ql-game .ql-lead-form .btn{width:100%;background:var(--orange);color:white;justify-content:center}
+#ql-game .ql-form-note{font-size:12px;color:#666;text-align:center;margin:0}
+#ql-game #ql-lead-status{font-size:15px;text-align:center;color:var(--navy)}
+#ql-game [hidden]{display:none!important}
+</style>
+</head>
+<body style="margin:0">
+<div id="ql-game" class="intro-active">
+  <div class="flying-coins" id="flying-coins" aria-hidden="true"></div>
+  <div class="container">
+    <header class="top">
+      <a href="https://www.qazline.kz/" class="brand" aria-label="Qazline — главная"><img src="https://gilmiyaroff.github.io/qazline_test/assets/qazline-logo.png" alt="Qazline" width="177" height="95"></a>
+      <div class="mobile-header-status" aria-live="polite"><span class="header-question" id="mobile-header-counter">ВОПРОС 1 / 20</span><span class="header-score"><img src="https://gilmiyaroff.github.io/qazline_test/monety/assets/qazline-gold-coin.webp" alt=""><span id="coin-header">0 монет</span></span></div>
+      <div class="tag">МИНИ-ИГРА · QAZLINE</div>
+    </header>
+  </div>
+
+  <main>
+    <section class="container intro" id="intro-screen" aria-label="Начало игры">
+      <div class="hero">
+        <div class="tiny-kicker">Казахский для реальной жизни</div>
+        <h1 class="display">ОТВЕЧАЙТЕ НА ВОПРОСЫ <span>ПОЛУЧАЙТЕ МОНЕТЫ</span></h1>
+        <div class="facts">
+          <span class="fact">✦ 20 вопросов</span>
+          <span class="fact">◷ 5–7 минут</span>
+          <span class="fact"><span class="gold-coin" aria-hidden="true"></span> 100 монет = 500 ₸</span>
+        </div>
+        <div class="button-line"><button class="btn" id="start-btn" type="button">Начать игру</button></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-top"><div class="art-chip art-chip-navy">Заработайте монеты</div><div class="art-chip art-chip-orange">Получите скидку<strong>до 10 000 ₸</strong></div></div>
+        <div class="big-coin"><img class="coin-art" src="https://gilmiyaroff.github.io/qazline_test/monety/assets/qazline-gold-coin.webp" alt=""></div>
+      </div>
+    </section>
+
+    <section class="container play hidden" id="quiz-screen" aria-label="Вопросы">
+      <div class="game-top">
+        <div class="game-heading"><div class="game-title"><span class="desktop-label">QAZLINE <span style="font-weight:500;color:#9399ac">/ Игра на скидку</span></span><span class="mobile-question-counter" id="mobile-question-counter">ВОПРОС 1 / 20</span></div></div>
+        <div class="score-box" aria-live="polite"><img class="mini-coin" src="https://gilmiyaroff.github.io/qazline_test/monety/assets/qazline-gold-coin.webp" alt=""><span class="score-desktop" id="coin-top">0 монет</span><span class="score-mobile" id="coin-top-mobile">0 монет</span></div>
+      </div>
+      <div class="game-wrap">
+        <aside class="journey" aria-label="Этапы игры">
+          <h3>ВАШ МАРШРУТ</h3>
+          <div id="stage-list"></div>
+          <p class="journey-note">Правильно с первого раза — 100 монет (500 ₸), со второго — 50 монет (250 ₸). За две ошибки монеты не начисляются.</p>
+        </aside>
+        <div class="question-panel">
+          <div class="question-head">
+            <div class="progress-meta"><span id="question-counter">ВОПРОС 1 / 20</span><span class="overline" id="stage-counter">Этап 1 из 5</span></div>
+            <div class="progress-track" aria-hidden="true"><span class="progress-fill" id="progress-fill"></span></div>
+          </div>
+          <div class="scene">
+            <div class="scene-flex"><div class="scene-icon" id="scene-icon" aria-hidden="true"><img class="scene-image" id="scene-image" alt="" width="640" height="640" decoding="async"><span class="scene-emoji" id="scene-emoji"></span></div><div class="scene-copy"><div class="scene-label" id="scene-label"></div><p id="scene-context"></p><div class="speech" id="scene-speech"></div><h2 class="question-title" id="question-title"></h2></div></div>
+            <div id="feedback" aria-live="polite"></div>
+          </div>
+          <div class="question-body">
+            <div class="choices" id="choices" role="group" aria-label="Варианты ответа"></div>
+            <div class="question-actions"><div class="earned" id="earned-note">С первой попытки <b>+100 монет</b></div><button class="back-btn" id="back-btn" type="button">← Главная</button><button class="btn hidden" id="next-btn" type="button">Продолжить</button></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="result hidden" id="result-screen" aria-label="Ваш результат">
+      <div class="result-top"><div class="tiny-kicker">Игра завершена</div><h1 class="display">КЕРЕМЕТ! У ВАС ПОЛУЧИЛОСЬ!</h1></div>
+      <div class="certificate" id="result-card">
+        <h2 class="congrats">Поздравляем!</h2>
+        <div class="reward-block">
+          <div class="reward-caption">Вы заработали</div>
+          <div class="coins-number"><img class="coin-inline" src="https://gilmiyaroff.github.io/qazline_test/monety/assets/qazline-gold-coin.webp" alt=""> <span id="result-coins">0</span> монет</div>
+          <div class="reward-divider"></div>
+          <div class="reward-caption">Ваша скидка на обучение</div>
+          <div class="discount" id="result-discount">0 ₸</div>
+          <div class="discount-note"></div>
+        </div>
+        <p class="result-instruction">Укажите номер телефона, чтобы закрепить скидку за собой.</p>
+      </div>
+      <div class="result-actions">
+        <form id="ql-lead-form" class="ql-lead-form">
+          <label for="ql-phone">Номер телефона</label>
+          <input id="ql-phone" name="Phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
+          <button class="btn" id="ql-claim" type="submit">Забрать мою скидку</button>
+          <p class="ql-form-note">Нажимая кнопку, вы соглашаетесь на обработку персональных данных для связи с вами.</p>
+        </form>
+        <div id="ql-lead-status" role="status" aria-live="polite"></div>
+        <a class="btn wa-button" id="whatsapp-link" hidden target="_blank" rel="noopener noreferrer" href="https://wa.me/77082397128"><svg class="wa-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.47A11.75 11.75 0 0 0 12.1 0C5.63 0 .34 5.28.34 11.76c0 2.07.54 4.1 1.57 5.89L.24 24l6.5-1.7a11.72 11.72 0 0 0 5.35 1.29h.01c6.47 0 11.75-5.27 11.75-11.75a11.67 11.67 0 0 0-3.33-8.37ZM12.1 21.6c-1.74 0-3.45-.47-4.95-1.35l-.36-.21-3.86 1.01 1.03-3.76-.24-.39a9.78 9.78 0 0 1-1.49-5.14c0-5.43 4.43-9.85 9.87-9.85a9.78 9.78 0 0 1 6.99 2.9 9.8 9.8 0 0 1 2.88 7.02c0 5.44-4.43 9.87-9.87 9.87Zm5.41-7.4c-.3-.15-1.75-.86-2.02-.96-.27-.1-.46-.15-.66.15-.19.3-.76.96-.93 1.16-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.38-1.47a8.88 8.88 0 0 1-1.65-2.06c-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.66-1.58-.91-2.16-.24-.57-.49-.49-.67-.5h-.57c-.2 0-.52.07-.79.37s-1.04 1.02-1.04 2.48 1.06 2.87 1.2 3.06c.15.2 2.07 3.16 5.02 4.43.7.3 1.25.48 1.68.61.7.22 1.33.19 1.83.11.56-.08 1.75-.72 2-1.42.25-.7.25-1.3.17-1.42-.08-.12-.27-.2-.57-.35Z"/></svg> Написать в WhatsApp</a>
+        <button class="btn review-button" id="review-btn" type="button">← Посмотреть ответы</button>
+      </div>
+      <p class="result-disclaimer">Скидка действует на обучение в Qazline. Возможность её применения и условия уточняйте у менеджера.</p>
+    </section>
+  </main>
+  <div class="test-reset-wrap"><button class="test-reset-btn" id="test-reset-btn" type="button">↻ Начать тест заново · тестовый режим</button></div>
+  <footer class="foot">Qazline · Қазақша сөйлейік!</footer>
+</div>
+<script>
+(function(){
+  'use strict';
+  const PRICE_PER_COIN = 5;
+  const FIRST_TRY_COINS = 100;
+  const SECOND_TRY_COINS = 50;
+  const MAX_DISCOUNT = 10000;
+  const WHATSAPP_NUMBER = '77082397128'; // Номер взят из опубликованного мини-урока Qazline.
+  // Относительные пути работают в GitHub Pages и на локальном сервере; абсолютные — в HTML-вставке Tilda.
+  const IMAGE_ROOT = 'https://gilmiyaroff.github.io/qazline_test/monety/images/';
+  const IMAGE_FILES = [
+    'qazline_01_privetstvie.webp',
+    'qazline_02_kak_dela.webp',
+    'qazline_03_menya_zovut_dana_v2.webp',
+    'qazline_04_do_vstrechi.webp',
+    'qazline_05_chay_v_kofeyne.webp',
+    'qazline_06_spasibo_za_zakaz.webp',
+    'qazline_07_prosim_vody.webp',
+    'qazline_08_bolshe_nichego.webp',
+    'qazline_09_skolko_stoit_kniga.webp',
+    'qazline_10_tsena_dve_tysyachi.webp',
+    'qazline_11_dva_bileta_v_kino.webp',
+    'qazline_12_bolshe_nichego_v_magazine.webp',
+    'qazline_13_ostanovite_taksi_zdes.webp',
+    'qazline_14_edem_v_aeroport.webp',
+    'qazline_15_gde_apteka.webp',
+    'qazline_16_kotoryy_chas.webp',
+    'qazline_17_segodnya_svoboden.webp',
+    'qazline_18_vstretimsya_vecherom.webp',
+    'qazline_19_oplata_kartoy.webp',
+    'qazline_20_finalnyy_dialog_o_knige.webp'
+  ];
+  // Новая версия хранилища: предыдущие результаты нельзя достоверно пересчитать
+  // (раньше и первая, и вторая попытки приносили по одной монете).
+  const STORAGE_KEY = 'qazline-miniquiz-tilda-v1';
+  const stages = [
+    {name:'Знакомство',label:'Первые фразы'},
+    {name:'Заходим в кафе',label:'Вежливые просьбы'},
+    {name:'В магазине',label:'Покупки и цены'},
+    {name:'По городу',label:'Такси и дорога'},
+    {name:'Разговор без страха',label:'Жизненные диалоги'}
+  ];
+  // Все 20 ситуаций рассчитаны на новичков. Примеры и объяснения проверяются методистом до коммерческого запуска.
+  const questions = [
+    {emoji:'👋',place:'На улице',context:'Вы встречаете знакомого. Он улыбается и говорит:',speech:'Сәлем!',prompt:'Как ответите на приветствие?',options:['Рақмет!','Сәлем!','Қайырлы түн!','Сау бол!'],correct:1,explain:'«Сәлем!» — дружеское «Привет!». Можно просто ответить так же.'},
+    {emoji:'🙂',place:'Первая встреча',context:'Знакомый интересуется, как у вас дела:',speech:'Қалың қалай? · Как дела?',prompt:'Какой ответ подойдёт?',options:['Сау бол!','Менің атым Дана.','Жақсы, рақмет!','Мен Астанада тұрамын.'],correct:2,explain:'«Жақсы, рақмет!» — «Хорошо, спасибо!». Очень полезный ответ на каждый день.'},
+    {emoji:'🤝',place:'Давайте знакомиться',context:'Новый знакомый спрашивает, откуда вы приехали:',speech:'Қайдан келдің? · Откуда приехал(а)?',prompt:'Как сказать, что вы приехали из Алматы?',options:['Мен Алматыдан келдім.','Мен Алматыда тұрамын.','Мен Алматыға барамын.','Мен Алматыда оқимын.'],correct:0,explain:'«Мен Алматыдан келдім» — «Я приехал(а) из Алматы». Окончание «-дан» здесь указывает, откуда вы приехали. «Алматыда» — в Алматы, а «Алматыға» — в Алматы (куда).'},
+    {emoji:'🙌',place:'До встречи!',context:'Вы уходите после приятного разговора.',speech:'',prompt:'Как попрощаетесь с другом на казахском?',options:['Қайырлы таң!','Кешіріңіз!','Сәлем!','Сау бол!'],correct:3,explain:'«Сау бол!» — «Пока!». Вежливый вариант — «Сау болыңыз!».'},
+
+    {emoji:'☕',place:'Кофейня',context:'Бариста предлагает вам чай и спрашивает:',speech:'Шай ішесіз бе? · Будете чай?',prompt:'Как ответить: «Да, буду пить чай»?',options:['Жоқ, шай ішпеймін.','Иә, шай ішемін!','Маған кофе керек.','Су ішемін.'],correct:1,explain:'«Иә, шай ішемін!» — «Да, буду пить чай!». «Иә» — да, «шай» — чай, «ішемін» — буду пить.'},
+    {emoji:'🥐',place:'У кассы',context:'Бариста принёс ваш заказ.',speech:'',prompt:'Как поблагодарите его?',options:['Сау болыңыз!','Кешіріңіз!','Рақмет!','Сәлеметсіз бе!'],correct:2,explain:'«Рақмет!» — «Спасибо!». Коротко, просто и всегда к месту.'},
+    {emoji:'🥤',place:'Ещё один заказ',context:'Вы в кофейне и хотите пить.',speech:'',prompt:'Как сказать: «Дайте мне воды, пожалуйста»?',options:['Маған су беріңізші.','Су бар ма?','Судың бағасы қанша?','Маған шай беріңізші.'],correct:0,explain:'«Маған су беріңізші» — «Дайте мне воды, пожалуйста». Так можно попросить и другие вещи.'},
+    {emoji:'🧁',place:'Всё заказали',context:'Бариста спрашивает, нужно ли что-то ещё:',speech:'Тағы бірдеңе керек пе? · Что-нибудь ещё?',prompt:'Как вежливо отказаться от дополнительного заказа?',options:['Тағы бір кофе беріңізші.','Маған десерт беріңізші.','Иә, тағы шай аламын.','Жоқ, рақмет. Керек емес!'],correct:3,explain:'«Жоқ, рақмет. Керек емес!» — «Нет, спасибо. Не нужно!». «Керек емес» означает «не нужно». Так вежливо отказываются от дополнительного заказа. Другие варианты — новые заказы.'},
+
+    {emoji:'📚',place:'Книжный магазин',context:'Вы показываете продавцу интересную книгу.',speech:'',prompt:'Как спросить: «Сколько стоит эта книга?»',options:['Бұл кітап қайда?','Мына кітап қанша тұрады?','Бұл кітап бар ма?','Бұл кітап жақсы ма?'],correct:1,explain:'«Мына кітап қанша тұрады?» — «Сколько стоит вот эта книга?». «Мына» уместно, когда вы показываете на книгу, а «қанша тұрады?» — «сколько стоит?».'},
+    {emoji:'💳',place:'Узнаём цену',context:'Продавец отвечает на ваш вопрос о цене:',speech:'Жеті мың теңге.',prompt:'Сколько стоит покупка?',options:['700 ₸','17 ₸','7 000 ₸','77 ₸'],correct:2,explain:'«Жеті мың теңге» — семь тысяч тенге. Вы уже умеете понимать цены!' },
+    {emoji:'🎟️',place:'У билетной кассы',context:'Вы пришли в кино с другом и хотите узнать цену.',speech:'',prompt:'Как спросить, сколько стоят два билета?',options:['Екі билет қанша тұрады?','Бір билет беріңізші.','Бір билет қанша тұрады?','Екі билет бар ма?'],correct:0,explain:'«Екі билет қанша тұрады?» — «Сколько стоят два билета?». «Екі» — два, а «қанша тұрады?» — «сколько стоит?».'},
+    {emoji:'🛍️',place:'На кассе магазина',context:'Вы закончили покупки. Продавец спрашивает:',speech:'Тағы не керек? · Что ещё нужно?',prompt:'Как вежливо сказать: «Это всё, спасибо»?',options:['Маған пакет беріңізші.','Тағы бір нан аламын.','Су бар ма?','Болды, рақмет!'],correct:3,explain:'«Болды, рақмет!» — «Это всё, спасибо!». Так можно закончить заказ, не прося ничего дополнительно.'},
+
+    {emoji:'🚕',place:'В такси',context:'Такси подъехало к нужному месту.',speech:'',prompt:'Как попросить водителя остановиться здесь?',options:['Оңға бұрылыңызшы.','Осы жерден тоқтаңызшы.','Солға бұрылыңызшы.','Тура жүріңізші.'],correct:1,explain:'«Осы жерден тоқтаңызшы» — «Остановитесь здесь, пожалуйста». Вежливая просьба водителю остановиться у нужного места.'},
+    {emoji:'🛫',place:'Едем в аэропорт',context:'Водитель задаёт вопрос:',speech:'Қайда барасыз? · Куда едете?',prompt:'Как коротко ответить: «В аэропорт»?',options:['Үйге.','Вокзалға.','Әуежайға.','Мектепке.'],correct:2,explain:'«Әуежайға» — «В аэропорт». Короткий ответ тоже может быть полноценным.'},
+    {emoji:'🏥',place:'Нужна помощь',context:'Вы ищете аптеку в незнакомом районе и обращаетесь к прохожему.',speech:'',prompt:'Как вежливо спросить, есть ли аптека поблизости?',options:['Кешіріңіз, жақын жерде дәріхана бар ма?','Кешіріңіз, дәріхана ашық па?','Кешіріңіз, жақын жерде дүкен бар ма?','Кешіріңіз, дәріхана нешеде ашылады?'],correct:0,explain:'«Кешіріңіз, жақын жерде дәріхана бар ма?» — «Извините, поблизости есть аптека?». Так естественно обратиться к прохожему.'},
+    {emoji:'🕒',place:'Возле остановки',context:'Кто-то спрашивает время:',speech:'Қазір сағат неше? · Который час?',prompt:'Как сказать: «Сейчас половина третьего (2:30)»?',options:['Сағат үшке жиырма минут қалды.','Сағат төрт жиырма.','Сағат үш он бес.','Сағат екі жарым.'],correct:3,explain:'«Сағат екі жарым» — «Половина третьего» (2:30). «Сағат» — час, «екі» — два, «жарым» — половина.' },
+
+    {emoji:'📱',place:'Переписка с другом',context:'На телефон приходит сообщение:',speech:'Бүгін боссың ба? · Сегодня свободен?',prompt:'Как ответить: «Да, сегодня я свободен»?',options:['Бүгін жұмысым көп.','Иә, бүгін боспын!','Бүгін уақытым жоқ.','Ертең бос боламын.'],correct:1,explain:'«Иә, бүгін боспын!» — «Да, сегодня я свободен!». «Бүгін» означает «сегодня». Теперь можно договариваться о встрече.'},
+    {emoji:'🌆',place:'Планы на вечер',context:'Друг предлагает встретиться:',speech:'Кешке кездесеміз бе? · Встретимся вечером?',prompt:'Как согласиться на встречу?',options:['Жоқ, бүгін қолым тимейді.','Ертең кездесеміз бе?','Жақсы, кешке кездесейік!','Кешке үйде боламын.'],correct:2,explain:'«Жақсы, кешке кездесейік!» — «Хорошо, давай встретимся вечером!». «Кешке» означает «вечером». Это естественный способ согласиться с предложением друга.'},
+    {emoji:'💳',place:'Покупка в магазине',context:'Вы стоите у кассы магазина.',speech:'',prompt:'Как спросить, можно ли оплатить картой?',options:['Картамен төлеуге бола ма?','Қолма-қол төлеуге бола ма?','Картамен төлеймін.','Төлемді қалай жасаймын?'],correct:0,explain:'«Картамен төлеуге бола ма?» — «Можно оплатить картой?». Суперполезная фраза для покупок.'},
+    {emoji:'🏆',place:'Финальный диалог',context:'Вы общаетесь с продавцом в книжном магазине.',speech:'',prompt:'Какой диалог поможет узнать стоимость книги?',options:['Сәлеметсіз бе! Бұл кітапты көре аламын ба? Рақмет!','Сәлеметсіз бе! Бұл кітап бар ма? Рақмет!','Сәлеметсіз бе! Бұл кітап қайда тұр? Рақмет!','Сәлеметсіз бе! Бұл кітап қанша тұрады? Рақмет!'],correct:3,explain:'Отлично! «Сәлеметсіз бе!» — здравствуйте, «Бұл кітап қанша тұрады?» — сколько стоит эта книга, «Рақмет!» — спасибо.'}
+  ];
+  // Переводы в порядке исходного options, а не перемешанных букв на экране.
+  const OPTION_TRANSLATIONS = [
+    ['Спасибо!','Привет!','Доброй ночи!','Пока!'],
+    ['Пока!','Меня зовут Дана.','Хорошо, спасибо!','Я живу в Астане.'],
+    ['Я приехал(а) из Алматы.','Я живу в Алматы.','Я еду в Алматы.','Я учусь в Алматы.'],
+    ['Доброе утро!','Извините!','Привет!','Пока!'],
+    ['Нет, я не пью чай.','Да, буду пить чай!','Мне нужен кофе.','Я пью воду.'],
+    ['До свидания!','Извините!','Спасибо!','Здравствуйте!'],
+    ['Дайте мне воды, пожалуйста.','Есть вода?','Сколько стоит вода?','Дайте мне чай, пожалуйста.'],
+    ['Ещё один кофе, пожалуйста.','Дайте мне десерт, пожалуйста.','Да, возьму ещё чай.','Нет, спасибо. Не нужно!'],
+    ['Где эта книга?','Сколько стоит эта книга?','Есть ли эта книга?','Эта книга хорошая?'],
+    ['Семьсот тенге.','Семнадцать тенге.','Семь тысяч тенге.','Семьдесят семь тенге.'],
+    ['Сколько стоят два билета?','Один билет, пожалуйста.','Сколько стоит один билет?','Есть ли два билета?'],
+    ['Дайте мне пакет, пожалуйста.','Возьму ещё один хлеб.','Есть вода?','Всё, спасибо!'],
+    ['Поверните направо, пожалуйста.','Остановитесь здесь, пожалуйста.','Поверните налево, пожалуйста.','Езжайте прямо, пожалуйста.'],
+    ['Домой.','На вокзал.','В аэропорт.','В школу.'],
+    ['Извините, поблизости есть аптека?','Извините, аптека открыта?','Извините, поблизости есть магазин?','Извините, во сколько открывается аптека?'],
+    ['Без двадцати три (2:40).','Четыре часа двадцать минут (4:20).','Три часа пятнадцать минут (3:15).','Половина третьего (2:30).'],
+    ['Сегодня у меня много работы.','Да, сегодня я свободен (свободна)!','Сегодня у меня нет времени.','Завтра я буду свободен (свободна).'],
+    ['Нет, сегодня я занят(а).','Встретимся завтра?','Хорошо, давай встретимся вечером!','Вечером буду дома.'],
+    ['Можно оплатить картой?','Можно оплатить наличными?','Я оплачу картой.','Как мне оплатить?'],
+    ['Здравствуйте! Можно посмотреть эту книгу? Спасибо!','Здравствуйте! Эта книга есть в наличии? Спасибо!','Здравствуйте! Где находится эта книга? Спасибо!','Здравствуйте! Сколько стоит эта книга? Спасибо!']
+  ];
+  // Порядок вариантов на экране (индексы исходных options).
+  // За 20 вопросов правильный вариант: A — 4 раза, B — 5, C — 5, D — 6.
+  // Порядок фиксирован, чтобы ответы не менялись при повторной попытке и перезагрузке.
+  const ANSWER_ORDERS = [
+    [2,0,1,3], [0,2,3,1], [0,3,1,2], [2,1,0,3],
+    [2,3,0,1], [0,2,1,3], [0,2,1,3], [0,2,3,1],
+    [3,0,2,1], [3,2,1,0], [2,3,0,1], [0,1,2,3],
+    [1,2,0,3], [0,2,3,1], [2,3,1,0], [2,1,3,0],
+    [1,2,0,3], [0,1,3,2], [3,0,1,2], [0,2,3,1]
+  ];
+  const $ = id => document.getElementById(id);
+  const formatNumber = n => new Intl.NumberFormat('ru-RU').format(n);
+  const money = n => formatNumber(n) + ' ₸';
+  const coinText = n => { const rem = n % 10, tens = n % 100; return formatNumber(n) + ' ' + (tens >= 11 && tens <= 14 ? 'монет' : rem === 1 ? 'монета' : rem >= 2 && rem <= 4 ? 'монеты' : 'монет'); };
+  const discountFor = coins => Math.min(MAX_DISCOUNT, coins * PRICE_PER_COIN);
+  const rewardFor = attempt => attempt === 1 ? FIRST_TRY_COINS : attempt === 2 ? SECOND_TRY_COINS : 0;
+  const state = {index:0, highestIndex:0, coins:0, attempts:0, tried:[], resolved:false, finished:false, started:false, screen:'intro', reviewing:false, history:[]};
+  function saveQuestion(){
+    if(!state.started||state.finished||state.index>=questions.length)return;
+    if(state.history[state.index]?.legacy)return;
+    state.history[state.index]={attempts:state.attempts,tried:[...state.tried],resolved:state.resolved};
+  }
+  function loadQuestion(index){
+    const saved=state.history[index];
+    state.attempts=saved?.attempts||0;
+    state.tried=Array.isArray(saved?.tried)?[...saved.tried]:[];
+    state.resolved=Boolean(saved?.resolved);
+  }
+  function persist(){
+    saveQuestion();
+    try{localStorage.setItem(STORAGE_KEY,JSON.stringify(state));}catch(e){}
+  }
+  function restore(){
+    try{
+      const previous=JSON.parse(localStorage.getItem(STORAGE_KEY)||'null');
+      if(!previous?.started)return;
+      if(!Number.isInteger(previous.index)||previous.index<0||previous.index>=questions.length||!Number.isInteger(previous.coins)||previous.coins<0||previous.coins>20*FIRST_TRY_COINS||previous.coins%SECOND_TRY_COINS!==0||typeof previous.finished!=='boolean')return;
+      Object.assign(state,previous);
+      state.tried=Array.isArray(previous.tried)?previous.tried.filter(n=>Number.isInteger(n)&&n>=0&&n<4):[];
+      if(Array.isArray(previous.history)){
+        state.history=previous.history.slice(0,questions.length).map(entry=>entry&&typeof entry==='object'?{
+          attempts:Number.isInteger(entry.attempts)?Math.min(2,Math.max(0,entry.attempts)):0,
+          tried:Array.isArray(entry.tried)?entry.tried.filter(n=>Number.isInteger(n)&&n>=0&&n<4).slice(0,2):[],
+          resolved:Boolean(entry.resolved),legacy:Boolean(entry.legacy)
+        }:null);
+      }else{
+        // Старая версия хранила только текущий вопрос. Предыдущие блокируем от повторного начисления.
+        state.history=Array.from({length:previous.index+1},(_,i)=>i<previous.index
+          ?{attempts:2,tried:[],resolved:true,legacy:true}
+          :{attempts:previous.attempts||0,tried:[...state.tried],resolved:Boolean(previous.resolved)});
+      }
+      state.highestIndex=Number.isInteger(previous.highestIndex)?Math.max(state.index,Math.min(questions.length-1,previous.highestIndex)):state.index;
+      state.screen=['intro','quiz','result'].includes(previous.screen)?previous.screen:'quiz';
+      state.reviewing=previous.reviewing===true;
+      if(state.finished&&state.screen==='intro'){showIntro();}
+      else if(state.finished&&state.screen==='quiz'&&state.reviewing){loadQuestion(state.index);showQuiz(false);}
+      else if(state.finished){showResult();}
+      else if(state.screen==='intro'){showIntro();}
+      else{loadQuestion(state.index);showQuiz(false);}
+    }catch(e){}
+  }
+  function setScreen(name){['intro','quiz','result'].forEach(s=>$(s+'-screen').classList.toggle('hidden',s!==name));$('ql-game').classList.toggle('playing',name==='quiz');$('ql-game').classList.toggle('intro-active',name==='intro');}
+  function updateScore(){ $('coin-top').textContent=coinText(state.coins);$('coin-top-mobile').textContent=coinText(state.coins);$('coin-header').textContent=coinText(state.coins); }
+  function showIntro(){state.screen='intro';setScreen('intro');$('start-btn').textContent=state.finished?'Посмотреть награду':state.started?'Продолжить игру':'Начать игру';persist();window.scrollTo({top:0,behavior:'instant'});}
+  function showQuiz(resume=true){
+    if(resume&&state.started){saveQuestion();state.index=state.highestIndex;loadQuestion(state.index);}
+    state.started=true;state.screen='quiz';setScreen('quiz');renderQuestion();persist();
+  }
+  function stageOf(index){return Math.min(4,Math.floor(index/4));}
+  function renderStages(){const current=stageOf(state.index);$('stage-list').innerHTML=stages.map((s,i)=>'<div class="journey-step '+(i<current?'done':i===current?'active':'')+'"><span class="journey-number">'+(i<current?'✓':i+1)+'</span><span><strong>'+s.name+'</strong><small>'+s.label+'</small></span></div>').join('');}
+  function renderQuestion(){
+    const q=questions[state.index];if(!q){showResult();return;}
+    setScreen('quiz');updateScore();renderStages();
+    const progressText='ВОПРОС '+(state.index+1)+' / 20';
+    $('question-counter').textContent=progressText;
+    $('mobile-question-counter').textContent=progressText;
+    $('mobile-header-counter').textContent=progressText;
+    $('back-btn').textContent=state.index===0?'← Главная':'← Назад';
+    $('stage-counter').textContent='Этап '+(stageOf(state.index)+1)+' из 5';
+    $('progress-fill').style.width=(state.index/20*100)+'%';
+    $('scene-label').textContent=q.place;
+    $('scene-emoji').textContent=q.emoji;
+    $('scene-icon').classList.remove('fallback');
+    const sceneImage=$('scene-image');
+    sceneImage.onerror=()=>{ $('scene-icon').classList.add('fallback'); };
+    sceneImage.src=IMAGE_ROOT+IMAGE_FILES[state.index];
+    if(state.index<IMAGE_FILES.length-1){const preload=new Image();preload.src=IMAGE_ROOT+IMAGE_FILES[state.index+1];}
+    $('scene-context').textContent=q.context;
+    $('scene-speech').textContent=q.speech;
+    $('scene-speech').classList.toggle('hidden',!q.speech);
+    $('question-title').textContent=q.prompt;
+    $('choices').innerHTML='';
+    ANSWER_ORDERS[state.index].forEach((originalIndex,position)=>{
+      const b=document.createElement('button');b.type='button';b.className='choice';b.dataset.answer=originalIndex;
+      b.innerHTML='<span class="letter">'+String.fromCharCode(65+position)+'</span><span class="choice-copy"></span>';
+      b.querySelector('.choice-copy').textContent=q.options[originalIndex];
+      b.addEventListener('click',()=>choose(originalIndex));
+      $('choices').appendChild(b);
+    });
+    $('feedback').innerHTML='';
+    $('next-btn').classList.toggle('hidden',!state.resolved);
+    $('next-btn').disabled=!state.resolved;
+    $('next-btn').textContent=state.index===19?(state.finished?'К результату':'Забрать награду'):'Продолжить';
+    $('earned-note').innerHTML='С первой попытки <b>+100 монет</b>';
+    if(state.history[state.index]?.legacy){
+      markAnswers();
+      $('next-btn').classList.remove('hidden');$('next-btn').disabled=false;
+      $('earned-note').textContent='Вопрос уже пройден';
+      feedback('','Результат сохранён','Монеты за этот вопрос уже учтены. Повторно отвечать не нужно.',true);
+    }else if(state.resolved){renderResolved();}else if(state.attempts===1){renderRetry();}
+  }
+  function markAnswers(){const q=questions[state.index];$('choices').querySelectorAll('.choice').forEach(b=>{const id=Number(b.dataset.answer);const isCorrect=id===q.correct;const isWrong=state.tried.includes(id)&&!isCorrect;b.classList.toggle('correct',state.resolved&&isCorrect);b.classList.toggle('wrong',isWrong);b.disabled=state.resolved||state.tried.includes(id);});}
+  function feedback(kind,heading,body,showTranslations=false){
+    const panel=document.createElement('div');panel.className='feedback '+kind;
+    const strong=document.createElement('strong');strong.textContent=heading;
+    const explanation=document.createElement('span');explanation.textContent=body;
+    const details=document.createElement('button');details.type='button';details.className='feedback-details';details.textContent='Почему?';
+    details.setAttribute('aria-expanded','false');
+    panel.append(strong,explanation,details);
+    if(showTranslations){
+      const translations=document.createElement('div');translations.className='answer-translations';
+      const title=document.createElement('div');title.className='translation-heading';title.textContent='Все варианты с переводом';translations.appendChild(title);
+      const q=questions[state.index];
+      ANSWER_ORDERS[state.index].forEach((originalIndex,position)=>{
+        const row=document.createElement('div');row.className='translation-row'+(originalIndex===q.correct?' correct':'');
+        const letter=document.createElement('div');letter.className='translation-letter';letter.textContent=String.fromCharCode(65+position);
+        const words=document.createElement('div');
+        const original=document.createElement('div');original.className='translation-original';original.textContent=q.options[originalIndex];
+        const meaning=document.createElement('div');meaning.className='translation-meaning';meaning.textContent=OPTION_TRANSLATIONS[state.index][originalIndex];
+        words.append(original,meaning);row.append(letter,words);translations.appendChild(row);
+      });
+      panel.appendChild(translations);
+    }
+    details.addEventListener('click',()=>{
+      const open=panel.classList.toggle('expanded');$('feedback').classList.toggle('expanded',open);
+      details.textContent=open?'Скрыть':'Почему?';details.setAttribute('aria-expanded',String(open));
+      if(open)requestAnimationFrame(()=>panel.scrollIntoView({behavior:'smooth',block:'start'}));
+    });
+    $('feedback').classList.remove('expanded');$('feedback').replaceChildren(panel);
+  }
+  function renderRetry(){markAnswers();feedback('try','Почти! Попробуйте ещё раз 💪','Осталась одна попытка. За правильный ответ получите 50 монет.');$('earned-note').innerHTML='Ещё одна попытка: <b>+50 монет</b>';}
+  function renderResolved(){
+    const q=questions[state.index];markAnswers();
+    $('next-btn').classList.remove('hidden');$('next-btn').disabled=false;
+    const success=state.tried[state.tried.length-1]===q.correct;
+    const reward=success?rewardFor(state.attempts):0;
+    $('earned-note').innerHTML=success?'<b>+'+reward+' монет</b> в копилку!':'<b>0 монет</b> · идём дальше';
+    feedback(success?'':'no',success?'Правильно! +'+reward+' монет':'Ничего страшного — вы учитесь!',q.explain,true);
+  }
+  function burst(reward){if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;const target=window.matchMedia('(max-width: 640px)').matches?$('coin-header'):$('coin-top');const rect=target.getBoundingClientRect();const el=document.createElement('div');el.className='coin-burst';el.innerHTML='+'+reward+' <span class="gold-coin" aria-hidden="true"></span>';el.style.left=Math.max(8,rect.left+rect.width/2-38)+'px';el.style.top=Math.max(68,rect.top+15)+'px';$('ql-game').appendChild(el);setTimeout(()=>el.remove(),1100);}
+  function choose(id){if(state.resolved||state.tried.includes(id))return;const q=questions[state.index];state.tried.push(id);state.attempts++;if(id===q.correct){const reward=rewardFor(state.attempts);state.coins+=reward;state.resolved=true;burst(reward);updateScore();renderResolved();}else if(state.attempts===1){renderRetry();}else{state.resolved=true;renderResolved();}persist();}
+  function scrollToQuestion(){const top=$('quiz-screen').getBoundingClientRect().top+window.scrollY-8;window.scrollTo({top,behavior:'smooth'});}
+  function next(){
+    if(!state.resolved)return;
+    saveQuestion();
+    if(state.index===19){state.finished=true;showResult();persist();return;}
+    state.index++;state.highestIndex=Math.max(state.highestIndex,state.index);
+    loadQuestion(state.index);renderQuestion();persist();scrollToQuestion();
+  }
+  function back(){
+    saveQuestion();
+    if(state.index===0){showIntro();return;}
+    state.index--;loadQuestion(state.index);renderQuestion();persist();scrollToQuestion();
+  }
+  function showResult(){state.finished=true;state.reviewing=false;state.screen='result';setScreen('result');$('result-coins').textContent=formatNumber(state.coins);$('result-discount').textContent=money(discountFor(state.coins));const message='Здравствуйте! Я прошёл(ла) интерактивную игру Qazline «Собери монеты» и набрал(а) '+coinText(state.coins)+'. Моя скидка — '+money(discountFor(state.coins))+'. Подскажите, как воспользоваться скидкой на обучение?';$('whatsapp-link').href='https://wa.me/'+WHATSAPP_NUMBER+'?text='+encodeURIComponent(message);if(state.leadSubmitted===true){$('ql-lead-form').hidden=true;$('whatsapp-link').hidden=false;document.querySelector('#ql-game .result-instruction').textContent='Скидка закреплена! Наш менеджер свяжется с вами.';}window.scrollTo({top:0,behavior:'instant'});}
+  function reviewAnswers(){state.reviewing=true;state.index=questions.length-1;loadQuestion(state.index);showQuiz(false);window.scrollTo({top:0,behavior:'instant'});}
+  // TILDA INTEGRATION: define window.qazlineSubmitLead(payload) before submission.
+  // Return a Promise resolving to {success:true} ONLY after the real form confirms success.
+  // No personal data is transmitted or stored by this standalone prototype.
+  const trackingKeys=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','utm_id','gclid','fbclid','ttclid'];
+  let attribution={};
+  try{attribution=JSON.parse(sessionStorage.getItem('ql-tilda-attribution')||'{}')||{};}catch(e){}
+  const query=new URLSearchParams(location.search);
+  trackingKeys.forEach(k=>{if(query.has(k))attribution[k]=query.get(k);});
+  if(!attribution.landing_page)attribution.landing_page=location.origin+location.pathname;
+  try{sessionStorage.setItem('ql-tilda-attribution',JSON.stringify(attribution));}catch(e){}
+  const demoMode=query.get('demo')==='1';
+  let submitting=false;
+  $('ql-lead-form').addEventListener('submit',async e=>{
+    e.preventDefault();
+    if(submitting||!state.finished)return;
+    let phone=$('ql-phone').value.replace(/\D/g,'');
+    if(phone.length===10)phone='7'+phone;
+    if(phone.length===11&&phone[0]==='8')phone='7'+phone.slice(1);
+    if(!/^7\d{10}$/.test(phone)){$('ql-lead-status').textContent='Введите корректный номер телефона +7.';return;}
+    const payload={...attribution,phone:'+'+phone,coins:state.coins,discount:discountFor(state.coins),source:'qazline_quiz',quiz_version:'tilda-v1'};
+    submitting=true;$('ql-claim').disabled=true;$('ql-lead-status').textContent='Отправляем заявку…';
+    try{
+      if(!demoMode&&typeof window.qazlineSubmitLead!=='function')throw Error('not_connected');
+      const result=demoMode?{success:true}:await window.qazlineSubmitLead(payload);
+      if(result?.success!==true)throw Error('submit_failed');
+      $('ql-lead-form').hidden=true;
+      document.querySelector('#ql-game .result-instruction').textContent=demoMode?'Демо: заявка не отправлена.':'Скидка закреплена! Наш менеджер свяжется с вами.';
+      $('ql-lead-status').textContent=demoMode?'Тестовый режим: данные никуда не отправлены.':'Вы также можете написать нам самостоятельно.';
+      $('whatsapp-link').hidden=false;
+      if(!demoMode){state.leadSubmitted=true;persist();}
+    }catch(err){$('ql-lead-status').textContent=err.message==='not_connected'?'Форма пока не подключена. Заявка не отправлена.':'Не удалось отправить заявку. Попробуйте ещё раз.';}
+    finally{submitting=false;$('ql-claim').disabled=false;}
+  });
+  if(demoMode)$('ql-lead-status').textContent='Демо-режим: заявка не отправляется.';
+  $('start-btn').addEventListener('click',()=>{if(state.finished){showResult();persist();}else showQuiz();});
+  $('review-btn').addEventListener('click',reviewAnswers);
+  $('back-btn').addEventListener('click',back);
+  $('next-btn').addEventListener('click',next);
+  $('test-reset-btn').addEventListener('click',()=>{
+    if(state.started&&!window.confirm('Начать тест заново? Все ответы, монеты и сохранённый прогресс будут сброшены.'))return;
+    try{localStorage.removeItem(STORAGE_KEY);}catch(e){}
+    window.location.reload();
+  });
+  document.addEventListener('keydown',e=>{if($('quiz-screen').classList.contains('hidden')||e.altKey||e.ctrlKey||e.metaKey||e.repeat)return;const i=Number(e.key)-1;if(i>=0&&i<4&&!state.resolved){const b=$('choices').querySelector('[data-answer="'+i+'"]');if(b&&!b.disabled)b.click();}else if(e.key==='Enter'&&state.resolved&&document.activeElement.tagName!=='BUTTON')next();});
+  // Монетки появляются по одной, редко и только на первом экране.
+  function spawnFlyingCoin(){
+    if(document.hidden||!$('ql-game').classList.contains('intro-active')||$('flying-coins').childElementCount>0)return;
+    const coin=document.createElement('span');
+    const leftLane=Math.random()<.5;
+    const x=leftLane?5+Math.random()*17:78+Math.random()*16;
+    const duration=4800+Math.random()*1700;
+    coin.className='flying-coin';
+    coin.style.left=x+'%';
+    coin.style.setProperty('--size',Math.round(22+Math.random()*12)+'px');
+    coin.style.setProperty('--drift',Math.round((Math.random()-.5)*75)+'px');
+    coin.style.setProperty('--duration',duration+'ms');
+    coin.addEventListener('animationend',()=>coin.remove(),{once:true});
+    $('flying-coins').appendChild(coin);
+    setTimeout(()=>coin.remove(),duration+150);
+  }
+  function scheduleFlyingCoin(){
+    if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+    setTimeout(()=>{spawnFlyingCoin();scheduleFlyingCoin();},4800+Math.random()*4200);
+  }
+  scheduleFlyingCoin();
+  restore();
+})();
+</script>
+</body>
+</html>
