@@ -14,7 +14,38 @@ body{background:#fcf8f4;overscroll-behavior:none}.wizard-shell{max-width:900px;h
 @media(max-width:600px){.wizard-shell{padding:0 12px}.wizard-header{padding:10px 0}.wizard-header .brand img{width:105px}.wizard-header .brand span{font-size:9px;padding-left:7px}.video-btn{font-size:12px;padding:8px 10px}.progress-box{margin-bottom:9px}.step-panel{padding:17px 14px;border-radius:18px;gap:12px;min-height:100%}.step-panel .choice{font-size:14px;padding:11px 10px;min-height:59px}.step-panel .choice small{font-size:11px}.step-panel .choice.compact{font-size:12px;padding:9px;min-height:48px}.step-panel .choices{gap:8px}.step-panel h1{font-size:28px}.step-panel p.lead{font-size:13px}.nav{padding-top:9px;gap:8px}.nav button{height:48px}.result .actions{grid-template-columns:1fr}.result .toast{padding:16px}.step-panel .input-label{font-size:12px}.step-panel .input-label textarea{min-height:60px}.step-panel .address-list .choice{min-height:42px}}
 @media(max-height:680px){.step-panel{gap:9px;padding-top:14px;padding-bottom:14px}.wizard-header{padding:8px 0}.progress-box{margin-bottom:7px}.step-panel .choice{min-height:48px;padding:9px}.nav button{height:44px}.step-panel h1{font-size:26px}}@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
-</style></head><body><div class="wizard-shell">
+
+/* Welcome screen and stable selection geometry. */
+[hidden]{display:none!important}
+.home-shell{max-width:720px;margin:auto;padding:18px 24px 30px}
+.home-shell .wizard-header{margin-bottom:12px}
+.home-card{background:white;border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);padding:clamp(18px,4vw,32px);display:grid;gap:16px}
+.home-card h1{font-size:clamp(28px,5vw,42px);line-height:1.13;letter-spacing:-1px;margin:0}
+.home-card p{margin:0;font-size:15px;line-height:1.5;color:var(--muted)}
+.home-card .frame{width:100%;border-radius:16px}
+.home-card .primary{min-height:54px;width:100%;font-size:16px}
+.home-card .video-caption{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;font-weight:700;color:var(--muted)}
+.home-card .video-caption span{color:var(--orange-dark)}
+.step-panel .choice{position:relative;padding-right:34px;align-self:stretch;min-width:0}
+.step-panel .choice.compact{padding-right:30px}
+.step-panel .choice::after{content:"✓";position:absolute;right:11px;top:50%;transform:translateY(-50%);margin:0;float:none;font-size:14px;color:var(--orange);opacity:0;pointer-events:none}
+.step-panel .choice[aria-pressed=true]::after{opacity:1;float:none;margin:0}
+.step-panel .picked{height:34px;min-height:34px;flex:none;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;align-items:center;scrollbar-width:none}
+.step-panel .picked .pick{flex:none;white-space:nowrap}
+.step-panel #wish-note{min-height:3em;margin:0}
+@media(max-width:600px){.home-shell{padding:12px 12px 24px}.home-shell .wizard-header{margin-bottom:8px}.home-card{border-radius:20px;gap:14px}.step-panel .choice{padding-right:29px}.step-panel .choice.compact{padding-right:26px}.step-panel .choice::after{right:8px}}
+</style></head><body>
+<div class="home-shell" id="home">
+<header class="wizard-header"><a class="brand" href="https://qazline.kz" aria-label="Qazline"><img src="../assets/qazline-logo.png" alt="Qazline"><span>КАЗАХСКИЙ<br>ЯЗЫК</span></a></header>
+<main class="home-card">
+<div class="step-kicker">ВИДЕОУРОК QAZLINE</div>
+<h1>Как красиво поздравить на казахском?</h1>
+<p>Посмотрите урок и соберите своё поздравление для любого случая.</p>
+<div class="frame"><iframe id="home-video" title="Как красиво поздравить на казахском языке?" src="https://www.youtube-nocookie.com/embed/GiR8xUUdCKs?rel=0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+<div class="video-caption"><span>Видеоурок</span><time>19:29</time></div>
+<button type="button" id="start-builder" class="primary">Конструктор поздравлений →</button>
+</main></div>
+<div class="wizard-shell" id="wizard" hidden>
 <header class="wizard-header"><a class="brand" href="https://qazline.kz" aria-label="Qazline"><img src="../assets/qazline-logo.png" alt="Qazline"><span>КОНСТРУКТОР<br>ПОЗДРАВЛЕНИЙ</span></a><button class="video-btn" type="button" id="video-open">▶ Видеоурок</button></header>
 <div class="progress-box"><div class="progress-meta"><span id="progress-text">Шаг 1</span><span id="progress-label"></span></div><div class="meter"><span id="progress-fill"></span></div></div>
 <main class="wizard-content" id="wizard-content"><section id="screen" class="step-panel" aria-live="polite"></section></main>
@@ -66,7 +97,7 @@ const labels={who:"Кому",category:"Тип события",event:"Повод"
 function getFlow(s){const e=eventFor(s.event);return ["who","category","event","wishes",...(s.event&&e[4]?.length?["special"]:[]),"personal","closing","result"]}
 function canNext(){switch(state.step){case"who":return!!state.form;case"category":return!!state.group;case"event":return!!state.event;case"wishes":return state.selected.length>0;case"closing":return!!state.closing;default:return true}}
 function title(k,t,p){return '<div class="step-kicker">'+escape(k)+'</div><h1>'+escape(t)+'</h1>'+(p?'<p class="lead">'+escape(p)+'</p>':'')}
-function heading(){let a=getFlow(state),i=Math.max(0,a.indexOf(state.step));el("progress-text").textContent="Шаг "+(i+1)+" из "+a.length;el("progress-label").textContent=labels[state.step];el("progress-fill").style.width=((i+1)/a.length*100)+"%";el("back").disabled=i===0;el("next").disabled=!canNext();el("next").textContent=state.step==="result"?"Собрать заново ↻":state.step==="closing"?"Собрать поздравление →":"Продолжить →"}
+function heading(){let a=getFlow(state),i=Math.max(0,a.indexOf(state.step));el("progress-text").textContent="Шаг "+(i+1)+" из "+a.length;el("progress-label").textContent=labels[state.step];el("progress-fill").style.width=((i+1)/a.length*100)+"%";el("back").disabled=false;el("next").disabled=!canNext();el("next").textContent=state.step==="result"?"Собрать заново ↻":state.step==="closing"?"Собрать поздравление →":"Продолжить →"}
 function render(scroll=true){
  const screen=el("screen");screen.className="step-panel"+(state.step==="result"?" result":"");let html="",f=forms[state.form]||forms.formal,e=eventFor(state.event);
  if(state.step==="who"){html=title("ТІЛЕКТЕР · QAZLINE","Кого поздравляем?","Выберите подходящую форму обращения. Мы автоматически изменим окончания в тексте.")+options(Object.entries(forms).map(([id,x])=>({id,label:x.label,sub:x.subtitle,active:state.form===id})),"form")+'<div class="hint">✦ Урок Динары можно открыть кнопкой «Видеоурок» вверху в любой момент.</div>'}
@@ -77,7 +108,7 @@ function render(scroll=true){
  if(state.step==="personal"){html=title("Личные детали","Добавьте своё обращение","Этот шаг необязательный. Можно указать имя и дописать собственное пожелание.")+'<div class="input-label">Готовое обращение<select id="address" class="secondary">'+f.addresses.map((p,i)=>'<option value="'+i+'" '+(i===state.address?'selected':'')+'>'+escape(p[0]?p[0]+" · "+p[1]:p[1])+'</option>').join('')+'</select></div><label class="input-label">Имя или своё обращение<input id="name" maxlength="60" placeholder="Например, Айжан" value="'+escape(state.name)+'"></label><label class="input-label">Своё пожелание на казахском<textarea id="custom" maxlength="250" placeholder="Необязательно">'+escape(state.custom)+'</textarea></label><label class="input-label">Перевод на русский (если хотите)<input id="customRu" maxlength="250" placeholder="Перевод вашей фразы" value="'+escape(state.customRu)+'"></label><p class="note">Свой текст добавляется без автоматического перевода. Остальные фразы переведём сами.</p>'}
  if(state.step==="closing"){html=title("Финал","Чем закончить?","Выберите завершающую фразу или оставьте поздравление без неё.")+options(closings.map(x=>({id:x[0],label:x[2],sub:x[1],active:state.closing===x[0]})),"closing")}
  if(state.step==="result"){let r=compose(state);html=title("ТІЛЕК · ГОТОВО","Ваше поздравление","Скопируйте текст и отправьте или прочитайте вслух.")+'<div class="toast"><div>ҚАЗАҚША</div><p class="toast-text" lang="kk">'+escape(r.kk)+'</p></div><details class="translation" open><summary>Перевод на русский</summary><p class="translated">'+escape(r.ru)+'</p></details><div class="actions"><button class="primary" type="button" data-action="copy" data-value="kk">Скопировать тост</button><button class="secondary" type="button" data-action="copy" data-value="both">С переводом</button></div><p class="status" role="status" id="copy-status">Можно вернуться назад и поменять любой выбор.</p><div class="hint">✦ Структура: обращение + поздравление с событием + пожелания.</div>'}
- screen.innerHTML=html;heading();if(scroll){el("wizard-content").scrollTop=0}
+ const previousScroll=el("wizard-content").scrollTop;screen.innerHTML=html;heading();el("wizard-content").scrollTop=scroll?0:previousScroll
 }
 function select(action,value){
  if(action==="form"&&forms[value]){if(state.form!==value){state.form=value;state.address=2;state.name=""}}
@@ -93,9 +124,11 @@ el("screen").addEventListener("click",ev=>{const b=ev.target.closest("[data-acti
 el("screen").addEventListener("input",ev=>{const id=ev.target.id;if(["name","custom","customRu"].includes(id))state[id]=ev.target.value});
 el("screen").addEventListener("change",ev=>{if(ev.target.id==="address"){state.address=Number(ev.target.value);state.name="";render(false)}});
 el("next").addEventListener("click",()=>{if(state.step==="result"){state=initial();render();return}if(!canNext())return;const a=getFlow(state),i=a.indexOf(state.step);state.step=a[i+1]||"result";render()});
-el("back").addEventListener("click",()=>{const a=getFlow(state),i=a.indexOf(state.step);if(i>0){state.step=a[i-1];render()}});
+el("back").addEventListener("click",()=>{const a=getFlow(state),i=a.indexOf(state.step);if(i>0){state.step=a[i-1];render()}else{showHome()}});
 async function copyText(both){let r=compose(state),v=both?r.kk+"\n\n"+r.ru:r.kk;try{await navigator.clipboard.writeText(v);el("copy-status").textContent="✓ Скопировано!"}catch(e){const t=document.createElement("textarea");t.value=v;t.style.cssText="position:fixed;opacity:0;pointer-events:none";document.body.append(t);t.select();try{if(!document.execCommand("copy"))throw Error();el("copy-status").textContent="✓ Скопировано!";t.remove()}catch(e){t.style.cssText="position:fixed;left:5%;top:10%;width:90%;height:70%;z-index:1000;background:white";t.select();t.addEventListener("blur",()=>t.remove(),{once:true});el("copy-status").textContent="Скопируйте выделенный текст вручную."}}}
 const videoUrl="https://www.youtube-nocookie.com/embed/GiR8xUUdCKs?rel=0";
+function showHome(){el("wizard").hidden=true;el("home").hidden=false;el("home-video").src=videoUrl;window.scrollTo(0,0)}
+el("start-builder").addEventListener("click",()=>{el("home-video").removeAttribute("src");el("home").hidden=true;el("wizard").hidden=false;render();window.scrollTo(0,0)});
 el("video-open").addEventListener("click",()=>{el("lesson-video").src=videoUrl;el("video-dialog").showModal()});
 el("video-close").addEventListener("click",()=>el("video-dialog").close());
 el("video-dialog").addEventListener("close",()=>{el("lesson-video").removeAttribute("src")});
