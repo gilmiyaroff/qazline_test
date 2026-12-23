@@ -34,19 +34,12 @@ body{background:#fcf8f4;overscroll-behavior:none}.wizard-shell{max-width:900px;h
 .step-panel .picked .pick{flex:none;white-space:nowrap}
 .step-panel #wish-note{min-height:3em;margin:0}
 @media(max-width:600px){.home-shell{padding:12px 12px 24px}.home-shell .wizard-header{margin-bottom:8px}.home-card{border-radius:20px;gap:14px}.step-panel .choice{padding-right:29px}.step-panel .choice.compact{padding-right:26px}.step-panel .choice::after{right:8px}}
-</style></head><body>
+</style><link rel="stylesheet" href="../assets/qz-lesson-ui.css?v=1"></head><body class="qz-ui qz-toast">
 <div class="home-shell" id="home">
-<header class="wizard-header"><a class="brand" href="https://qazline.kz" aria-label="Qazline"><img src="../assets/qazline-logo.png" alt="Qazline"><span>КАЗАХСКИЙ<br>ЯЗЫК</span></a></header>
-<main class="home-card">
-<div class="step-kicker">ВИДЕОУРОК QAZLINE</div>
-<h1>Как красиво поздравить на казахском?</h1>
-<p>Посмотрите урок и соберите своё поздравление для любого случая.</p>
-<div class="frame"><iframe id="home-video" title="Как красиво поздравить на казахском языке?" src="https://www.youtube-nocookie.com/embed/GiR8xUUdCKs?rel=0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
-<div class="video-caption"><span>Видеоурок</span><time>19:29</time></div>
-<button type="button" id="start-builder" class="primary">Конструктор поздравлений →</button>
-</main></div>
+<header class="top wizard-header qz-header"><a class="qz-brand" href="https://qazline.kz" aria-label="Qazline"><img class="qz-logo" src="../assets/qazline-logo.png" alt="Qazline"><span class="qz-brand-text">КАЗАХСКИЙ<br>ЯЗЫК</span></a><div class="qz-actions"><button type="button" class="qz-plain" id="home-video-top">Видеоурок</button><button type="button" class="qz-plain" id="home-reset">Начать заново ↺</button></div></header>
+<main><div class="qz-home"><div class="qz-kicker">ВИДЕОУРОК QAZLINE</div><h1>Как красиво поздравить на казахском?</h1><p>Посмотрите урок и соберите своё поздравление для любого случая.</p><div class="qz-tags"><span>20 поводов</span><span>23 пожелания</span><span>Готовое поздравление</span></div><div class="qz-video"><iframe id="home-video" title="Как красиво поздравить на казахском языке?" src="https://www.youtube-nocookie.com/embed/GiR8xUUdCKs?rel=0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="qz-video-caption"><span>Видеоурок</span><span>19:29</span></div><button type="button" class="qz-start" id="start-builder">Конструктор поздравлений →</button></div></main></div>
 <div class="wizard-shell" id="wizard" hidden>
-<header class="wizard-header"><a class="brand" href="https://qazline.kz" aria-label="Qazline"><img src="../assets/qazline-logo.png" alt="Qazline"><span>КОНСТРУКТОР<br>ПОЗДРАВЛЕНИЙ</span></a><button class="video-btn" type="button" id="video-open">▶ Видеоурок</button></header>
+<header class="top wizard-header qz-header"><a class="qz-brand" href="https://qazline.kz" aria-label="Qazline"><img class="qz-logo" src="../assets/qazline-logo.png" alt="Qazline"><span class="qz-brand-text">КАЗАХСКИЙ<br>ЯЗЫК</span></a><div class="qz-actions"><button type="button" class="qz-plain" id="video-open">Видеоурок</button><button type="button" class="qz-plain" id="wizard-reset">Начать заново ↺</button></div></header>
 <div class="progress-box"><div class="progress-meta"><span id="progress-text">Шаг 1</span><span id="progress-label"></span></div><div class="meter"><span id="progress-fill"></span></div></div>
 <main class="wizard-content" id="wizard-content"><section id="screen" class="step-panel" aria-live="polite"></section></main>
 <nav class="nav" aria-label="Навигация конструктора"><button id="back" class="secondary" type="button">← Назад</button><button id="next" class="primary" type="button">Продолжить →</button></nav>
@@ -128,6 +121,8 @@ el("back").addEventListener("click",()=>{const a=getFlow(state),i=a.indexOf(stat
 async function copyText(both){let r=compose(state),v=both?r.kk+"\n\n"+r.ru:r.kk;try{await navigator.clipboard.writeText(v);el("copy-status").textContent="✓ Скопировано!"}catch(e){const t=document.createElement("textarea");t.value=v;t.style.cssText="position:fixed;opacity:0;pointer-events:none";document.body.append(t);t.select();try{if(!document.execCommand("copy"))throw Error();el("copy-status").textContent="✓ Скопировано!";t.remove()}catch(e){t.style.cssText="position:fixed;left:5%;top:10%;width:90%;height:70%;z-index:1000;background:white";t.select();t.addEventListener("blur",()=>t.remove(),{once:true});el("copy-status").textContent="Скопируйте выделенный текст вручную."}}}
 const videoUrl="https://www.youtube-nocookie.com/embed/GiR8xUUdCKs?rel=0";
 function showHome(){el("wizard").hidden=true;el("home").hidden=false;el("home-video").src=videoUrl;window.scrollTo(0,0)}
+function resetAll(){if(confirm('Начать заново? Текущие ответы будут очищены.')){state=initial();render();showHome()}}
+el('home-reset').addEventListener('click',resetAll);el('wizard-reset').addEventListener('click',resetAll);el('home-video-top').addEventListener('click',()=>el('home-video').scrollIntoView({block:'center'}));
 el("start-builder").addEventListener("click",()=>{el("home-video").removeAttribute("src");el("home").hidden=true;el("wizard").hidden=false;render();window.scrollTo(0,0)});
 el("video-open").addEventListener("click",()=>{el("lesson-video").src=videoUrl;el("video-dialog").showModal()});
 el("video-close").addEventListener("click",()=>el("video-dialog").close());
