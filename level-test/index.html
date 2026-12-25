@@ -5,7 +5,7 @@
 /* Placement result and share card */
 .placement-hero{position:relative;overflow:hidden;margin:19px 0 16px;padding:24px;border-radius:20px;background:#292f57;color:#fff}
 .placement-hero:after{content:"";position:absolute;width:240px;height:240px;border:1px solid #ffffff25;border-radius:50%;right:-106px;top:-104px;box-shadow:0 0 0 32px #ffffff09,0 0 0 65px #ffffff06;pointer-events:none}
-.placement-hero>*{position:relative;z-index:1}.placement-hero .eyebrow{color:#ffc18f;margin-bottom:9px}.placement-hero h3{font-size:clamp(24px,5vw,37px);font-weight:850;letter-spacing:-.04em;line-height:1.13;margin:0}.placement-hero .course-month{font-size:15px;color:#ffcead;margin:6px 0 14px;font-weight:700}.placement-hero .course-detail{font-size:14px;line-height:1.5;color:#ecebf3;max-width:540px}
+.placement-hero>*{position:relative;z-index:1}.placement-hero .eyebrow{color:#ffc18f;margin-bottom:9px}.placement-hero h3{font-size:clamp(24px,5vw,37px);font-weight:850;letter-spacing:-.04em;line-height:1.13;margin:0}.placement-hero #courseLevel{margin-bottom:12px}.placement-hero .course-detail{font-size:14px;line-height:1.5;color:#ecebf3;max-width:540px}
 #summaryScore{margin:16px 0 0;font-size:15px;letter-spacing:0}.placement-hero #summaryScore{color:#fff}.placement-heading{font-size:18px;font-weight:800;margin:0 0 9px}.placement-caption{color:var(--muted);font-size:13px;margin:0 0 14px}.placement-road{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:5px}
 .placement-stop{display:grid;grid-template-columns:24px minmax(0,1fr) auto;gap:10px;position:relative;align-items:center;padding:10px 12px;min-height:58px;border:1px solid transparent;border-radius:14px;isolation:isolate}.placement-stop:not(:last-child):before{content:"";position:absolute;left:23px;top:33px;height:calc(100% + 5px);width:2px;background:#e3ded9;z-index:-1}.placement-stop .stop-dot{width:23px;height:23px;border:2px solid #dcd7d1;background:#fff;border-radius:50%;display:grid;place-items:center;font-size:12px;color:#8c91a4;font-weight:800}.placement-stop .stop-name{font-weight:750;font-size:14px;line-height:1.3}.placement-stop .stop-month{display:block;font-size:11px;color:#75788a;line-height:1.4;margin-top:3px}.placement-stop .stop-tag{font-size:10px;font-weight:800;border-radius:20px;padding:6px 8px;color:#7a7b8e;background:#f5f2ef;white-space:nowrap}.placement-stop.past .stop-dot{border-color:#a5a8b9;background:#ececf1;color:#696e86}.placement-stop.current{background:#fff1e6;border-color:#ed6416}.placement-stop.current .stop-dot{background:#ed6416;border-color:#ed6416;color:white;box-shadow:0 0 0 3px #ffe0ca}.placement-stop.current .stop-tag{background:#ed6416;color:#fff}.placement-stop.current .stop-name{color:#a9450d}.placement-stop.unscored .stop-name{color:#7b7e90}
 .story-share{display:grid;grid-template-columns:100px minmax(0,1fr);align-items:center;gap:16px;background:#fcf8f4;border:1px solid #ede5de;border-radius:18px;padding:15px;margin:14px 0 20px}.story-share img{display:block;width:100%;aspect-ratio:9/16;border-radius:9px;background:#292f57;object-fit:contain;box-shadow:0 4px 15px #292f5720;cursor:pointer}.story-share h3{font-size:17px;line-height:1.25;margin:0 0 8px}.story-share p{font-size:12px;color:var(--muted);margin:0 0 11px}.story-buttons{display:flex;flex-wrap:wrap;gap:7px}.story-buttons button{font-size:12px;padding:10px 12px;min-height:43px;border-radius:10px}
@@ -15,7 +15,7 @@
 <section id="home" class="intro qz-home"><div><p class="qz-kicker">ДЕҢГЕЙ АНЫҚТАУ ТЕСТІ · QAZLINE</p><h1>Какой у вас <span>уровень казахского?</span></h1><p class="lead">Вам предстоит пройти тест из 30 заданий. Отвечайте самостоятельно, без подсказок и переводчика. Если не уверены, выберите наиболее подходящий вариант. В конце увидите свои результаты.</p><div class="chips"><span class="chip">30 заданий</span><span class="chip">3 блока</span><span class="chip">Чтение и аудирование</span></div><div class="actions"><button id="start" class="primary qz-start">Начать тест →</button></div></div><aside class="panel offer"><p class="eyebrow">Что вас ждёт</p><div class="item"><span class="symbol">✓</span><div>Грамматика<small>Проверьте знание слов и конструкций</small></div></div><div class="item"><span class="symbol">▶</span><div>Чтение и аудирование<small>Понимание текста и речи</small></div></div><div class="item"><span class="symbol">↗</span><div>Ваш результат<small>Ваша ступень обучения и баллы по блокам</small></div></div></aside></section>
 <section class="quiz" id="quiz" hidden><div class="progress-label"><span id="block"></span><span id="count"></span></div><div class="track" role="progressbar" aria-label="Прогресс" aria-valuemin="0" aria-valuemax="30" aria-valuenow="0"><div id="fill" class="fill"></div></div><div id="stages" class="stages"></div><div class="panel question"><p id="kind" class="eyebrow"></p><div class="media" id="media"></div><h2 id="q"></h2><div class="choices" role="group" aria-label="Варианты ответа" id="choices"></div></div><div class="nav"><button id="back" class="ghost">← Назад</button><button id="next" class="primary">Продолжить →</button></div></section>
 <section class="panel result" id="result" hidden><p class="eyebrow">Сәтті аяқталды!</p><h2>Вы прошли тест</h2><p class="lead">Вот ваш ориентир на пути изучения казахского языка.</p>
-<div class="placement-hero" aria-live="polite"><p class="eyebrow">Ваш уровень по тесту</p><h3 id="courseLevel"></h3><p class="course-month" id="courseMonth"></p><p class="course-detail" id="courseDetail"></p><h3 id="summaryScore"></h3></div>
+<div class="placement-hero" aria-live="polite"><p class="eyebrow">Ваш уровень по тесту</p><h3 id="courseLevel"></h3><p class="course-detail" id="courseDetail"></p><h3 id="summaryScore"></h3></div>
 <h3 class="placement-heading">Ваш путь в Qazline</h3><p class="placement-caption">От первых шагов к более сложным темам. Отметка показывает рекомендуемую ступень для старта.</p><ol class="placement-road" id="placementRoad" aria-label="Карта уровней"></ol>
 <div class="story-share"><img id="storyThumb" alt="Карточка результата для сторис, нажмите для просмотра" tabindex="0" role="button"><div><h3>Мой казахский — мой прогресс</h3><p>Сохраните результат в формате 9:16 и поделитесь им в сторис.</p><div class="story-buttons"><button type="button" class="primary" id="storyShare">Поделиться</button><button type="button" class="ghost" id="storySave">Скачать PNG</button></div><p id="storyStatus" role="status" style="margin:6px 0 0"></p></div></div>
 <dialog id="storyDialog" class="story-dialog"><img id="storyLarge" alt="Карточка результата Qazline"><button id="storyClose" type="button" class="ghost">Закрыть</button></dialog>
@@ -35,12 +35,14 @@ function blockScore(level){let start=level*10,end=start+10,correct=0,total=0;for
    Adjacent intervals share endpoints in the source; use lower-bound inclusive, upper-bound exclusive
    (10,15,20,25 enter the next tier), with 30 included in the final tier. */
 const placementTiers=[
- {min:0,name:'Начинающий 2',month:'1-й месяц',detail:'Начните с закрепления базовых навыков и повторения основных тем.'},
- {min:10,name:'Начинающий 2',month:'3-й месяц',detail:'Вы уже понимаете часть базовых тем. Дополнительная практика поможет закрепить знания.'},
- {min:15,name:'Продолжающий',month:'1-й месяц',detail:'Вы понимаете основные темы. Пора переходить к более сложным заданиям и развивать речь.'},
- {min:20,name:'Продолжающий',month:'2-й месяц',detail:'Вы хорошо освоили материал повторения. Дополнительная практика поможет двигаться дальше.'},
- {min:25,name:'Средний',month:'1-й месяц',detail:'Вы хорошо справились с блоками теста и готовы знакомиться с новыми темами.'}
+ {min:0,name:'Начинающий 2',detail:'Начните с закрепления базовых навыков и повторения основных тем.'},
+ {min:10,name:'Начинающий 2',detail:'Вы уже понимаете часть базовых тем. Дополнительная практика поможет закрепить знания.'},
+ {min:15,name:'Продолжающий',detail:'Вы понимаете основные темы. Пора переходить к более сложным заданиям и развивать речь.'},
+ {min:20,name:'Продолжающий',detail:'Вы хорошо освоили материал повторения. Дополнительная практика поможет двигаться дальше.'},
+ {min:25,name:'Средний',detail:'Вы хорошо справились с блоками теста и готовы знакомиться с новыми темами.'}
 ];
+const displayRoute=[{name:'Начинающий 1',range:'Вне шкалы теста'},{name:'Начинающий 2',range:'0–14 баллов'},{name:'Продолжающий',range:'15–24 балла'},{name:'Средний',range:'25–30 баллов'}];
+function routeIndex(tier){return displayRoute.findIndex(p=>p.name===tier.name)}
 function placementIndex(score){let idx=0;for(let k=1;k<placementTiers.length;k++)if(score>=placementTiers[k].min)idx=k;return idx}
 let storyURL='',storyFile=null,storyVersion=0;
 function drawStories(score,idx){
@@ -60,13 +62,13 @@ function drawStories(score,idx){
  label(String(score),104,614,164,'#ffffff',800);label('/ 30',110+Math.max(111,String(score).length*100),605,54,'#c9cbe1',700);
  rounded(110,676,860,19,9,'#4b5077');if(score>0)rounded(110,676,860*score/30,19,Math.min(9,430*score/30),orange);
  label('ПРАВИЛЬНЫХ ОТВЕТОВ',110,747,25,'#ffc49b',700);
- label('Моя ступень',100,910,28,orange,750);label(tier.name,100,1000,56,ink,800);label(tier.month,100,1058,37,'#686d85',700);
+ label('Мой уровень',100,910,28,orange,750);label(tier.name,100,1000,56,ink,800);
  rounded(75,1103,930,572,36,'#ffffff');
  label('МОЙ ПУТЬ В QAZLINE',115,1170,25,'#73778b',750);
- const route=['Начинающий 1',...placementTiers.map(p=>p.name+' · '+p.month)];
- const ys=route.map((_,k)=>1230+k*76);
- ctx.strokeStyle='#e5e1dd';ctx.lineWidth=5;ctx.beginPath();ctx.moveTo(133,ys[0]-8);ctx.lineTo(133,ys[5]-8);ctx.stroke();
- route.forEach((name,k)=>{let active=k===idx+1;let before=k<idx+1;if(active)rounded(100,ys[k]-43,880,66,20,'#fff0e4');circle(133,ys[k]-8,active?22:14,active?orange:before&&k>0?'#8d91a8':'#dedbe2');if(active)circle(133,ys[k]-8,8,'#ffffff');label(name,177,ys[k]+5,active?33:30,active?ink:'#72778d',active?800:600);if(active){rounded(790,ys[k]-30,165,42,19,orange);label('Я ЗДЕСЬ',872,ys[k]-2,21,'#ffffff',750,'center')}});
+ const route=displayRoute.map(p=>p.name),current=routeIndex(tier);
+ const ys=route.map((_,k)=>1245+k*115);
+ ctx.strokeStyle='#e5e1dd';ctx.lineWidth=5;ctx.beginPath();ctx.moveTo(133,ys[0]-8);ctx.lineTo(133,ys[ys.length-1]-8);ctx.stroke();
+ route.forEach((name,k)=>{let active=k===current;let before=k<current;if(active)rounded(100,ys[k]-43,880,66,20,'#fff0e4');circle(133,ys[k]-8,active?22:14,active?orange:before&&k>0?'#8d91a8':'#dedbe2');if(active)circle(133,ys[k]-8,8,'#ffffff');label(name,177,ys[k]+5,active?33:30,active?ink:'#72778d',active?800:600);if(active){rounded(790,ys[k]-30,165,42,19,orange);label('Я ЗДЕСЬ',872,ys[k]-2,21,'#ffffff',750,'center')}});
  label('А какой уровень у тебя?',540,1742,39,ink,800,'center');label('qazline.kz/faildar/level-test',540,1803,29,orange,700,'center');
  label('Предварительный результат теста',540,1860,22,'#73778b',500,'center');ctx.restore();
  const url=c.toDataURL('image/png');$('storyThumb').src=url;$('storyLarge').src=url;
@@ -77,10 +79,10 @@ $('storySave').onclick=saveStory;
 $('storyShare').onclick=async()=>{if(storyFile&&navigator.share&&navigator.canShare?.({files:[storyFile]})){try{await navigator.share({files:[storyFile],title:'Мой уровень казахского · Qazline'});return}catch(e){if(e.name==='AbortError')return}}saveStory()};
 function showStory(){if(typeof $('storyDialog').showModal==='function')$('storyDialog').showModal();else $('storyDialog').setAttribute('open','')}
 $('storyThumb').onclick=showStory;$('storyThumb').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();showStory()}};$('storyClose').onclick=()=>{$('storyDialog').close()};
-function renderPlacement(score){const idx=placementIndex(score),p=placementTiers[idx];$('courseLevel').textContent=p.name;$('courseMonth').textContent=p.month;$('courseDetail').textContent=p.detail;
- const route=[{name:'Начинающий 1',month:'Предыдущая ступень · вне шкалы теста'},...placementTiers];$('placementRoad').replaceChildren(...route.map((stage,k)=>{
-  const active=k===idx+1,earlier=k<idx+1;const li=node('li',null,'placement-stop'+(active?' current':earlier?' past':'')+(k===0?' unscored':''));if(active)li.setAttribute('aria-current','step');
-  const dot=node('span',active?'●':String(k+1),'stop-dot');dot.setAttribute('aria-hidden','true');const title=node('div',stage.name,'stop-name');title.append(node('small',stage.month,'stop-month'));
+function renderPlacement(score){const idx=placementIndex(score),p=placementTiers[idx];$('courseLevel').textContent=p.name;$('courseDetail').textContent=p.detail;
+ const current=routeIndex(p);$('placementRoad').replaceChildren(...displayRoute.map((stage,k)=>{
+  const active=k===current,earlier=k<current;const li=node('li',null,'placement-stop'+(active?' current':earlier?' past':'')+(k===0?' unscored':''));if(active)li.setAttribute('aria-current','step');
+  const dot=node('span',active?'●':String(k+1),'stop-dot');dot.setAttribute('aria-hidden','true');const title=node('div',stage.name,'stop-name');title.append(node('small',stage.range,'stop-month'));
   li.append(dot,title,node('span',active?'Вы здесь':k===0?'':earlier?'Ранее':'Впереди','stop-tag'));if(k===0)li.lastChild.hidden=true;return li
  }));$('storyStatus').textContent='';drawStories(score,idx)}
 
